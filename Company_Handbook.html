@@ -1,0 +1,394 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Handbook — HR KANTANA Trainee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="afca8a87866a70c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'prism-yellow': '#FCE300',
+        'prism-cyan': '#00AEEF',
+        'prism-magenta': '#EC008C',
+        'status-success': '#14532D',
+        'status-success-bg': '#DCFCE7',
+        'status-info': '#00468B',
+        'status-info-bg': '#E0EEFF',
+        'status-warning': '#78350F',
+        'status-warning-bg': '#FEF3C7',
+        'status-purple': '#581C87',
+        'status-purple-bg': '#F3E8FF',
+        'status-teal': '#134E4A',
+        'status-teal-bg': '#CCFBF1',
+        'status-danger': '#7F1D1D',
+        'status-danger-bg': '#FEE2E2',
+        'status-neutral': '#374151',
+        'status-neutral-bg': '#F3F4F6',
+        'light-primary': '#00468B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00356B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7F7',
+        'light-on-secondary-container': '#0E223D',
+        'light-tertiary': '#9E005D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6F2',
+        'light-on-tertiary-container': '#4D002B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#161B22',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D5DBE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3F8',
+        'light-surface-container': '#E8EDF4',
+        'light-surface-container-high': '#E0E6EF',
+        'light-surface-container-highest': '#D8DFE9',
+        'light-on-surface': '#161B22',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#424B57',
+        'light-outline': '#717A87',
+        'light-outline-variant': '#C3CBD6',
+        'light-inverse-surface': '#232933',
+        'light-inverse-on-surface': '#F1F4F8',
+        'light-inverse-primary': '#9CC5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-8 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HR KANTANA Trainee</span>
+      </div>
+      <button type="button" onclick="toggleMobileSidebar()" aria-label="Toggle navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-[260px] lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between z-40">
+      <div class="flex flex-col gap-6 p-5">
+        <div class="flex flex-col gap-3 px-1">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-11 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">HR KANTANA Trainee</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kantana Holdings HR</p>
+            </div>
+          </div>
+          <div class="h-0.5 w-full rounded-full bg-gradient-to-r from-prism-yellow via-prism-cyan to-prism-magenta" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-i18n="nav_dashboard" data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="../company-handbook/CompanyHandbook.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-i18n="nav_handbook" data-design-text-token="label-lg" class="font-label text-label-lg">Company Handbook</span>
+          </a>
+          <a href="../recruitment-status/RecruitmentStatus.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            <span data-i18n="nav_recruitment" data-design-text-token="label-lg" class="font-label text-label-lg">Recruitment Status</span>
+          </a>
+          <a href="../document-checklist/DocumentChecklist.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-i18n="nav_documents" data-design-text-token="label-lg" class="font-label text-label-lg">Document Checklist &amp; Workflow</span>
+          </a>
+          <a href="../todo-handover/TodoHandover.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+            <span data-i18n="nav_handover" data-design-text-token="label-lg" class="font-label text-label-lg">To-Do Lists &amp; Handover</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-outline-variant flex flex-col gap-3">
+        <div role="group" aria-label="Language switcher" class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" id="lang-btn-en" onclick="setLang(&#39;en&#39;)" class="py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">EN</button>
+          <button type="button" id="lang-btn-th" onclick="setLang(&#39;th&#39;)" class="py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors">ไทย</button>
+        </div>
+        <div class="flex items-center gap-3 p-3 rounded bg-light-surface-container-low">
+          <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-sm shrink-0">PS</div>
+          <div class="min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Pimploy S.</p>
+            <p data-i18n="user_role" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">HR Trainee · Authorized</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <!-- Module Header -->
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-2 max-w-2xl">
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary uppercase tracking-wider">Module 1 · Company Information</p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">Company Handbook</h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Essential organizational overview, HR policies, and onboarding orientation for Kantana Holdings trainees.</p>
+          </div>
+          <div class="shrink-0">
+            <a href="https://sites.google.com/kantanadigital.com/kantanahandbook/%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%A3%E0%B8%A9%E0%B8%97" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">View Company Handbook</span>
+            </a>
+          </div>
+        </header>
+
+        <!-- Official Reference Banner -->
+        <section aria-labelledby="official-portal-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4 max-w-2xl">
+            <div class="w-11 h-11 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h2 id="official-portal-heading" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Official Kantana Holdings Google Sites Portal</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">To ensure you always read the latest approved regulations without version drift, the full handbook is hosted on Kantana Digital&#39;s official Google Sites page.</p>
+            </div>
+          </div>
+          <a href="https://sites.google.com/kantanadigital.com/kantanahandbook/%E0%B9%81%E0%B8%99%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%A3%E0%B8%A9%E0%B8%97" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-surface-container-low border border-light-outline-variant text-light-primary font-label hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Official Site</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+          </a>
+        </section>
+
+        <!-- Company Introduction & Essential Info -->
+        <section aria-labelledby="company-intro-heading" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-4">
+            <h2 id="company-intro-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">About Kantana Holdings</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Kantana Holdings oversees corporate shared services, talent management, finance, and legal operations across Kantana&#39;s media, production, and digital entertainment subsidiaries.</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">As an HR Trainee, your role supports daily recruitment coordination, employee document preparation, background verification, and smooth operational handovers between trainee cohorts.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-light-outline-variant">
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Working Hours</span>
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface tabular-nums">Mon–Fri · 09:00–18:00</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">HR Office Location</span>
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Ratchada HQ · Floor 4</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">HR Helpdesk</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">hr-ops@kantana.co.th</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainee Orientation Guide -->
+          <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-4">
+            <header class="flex items-center justify-between">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">New Trainee Orientation</h2>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">First Week</span>
+            </header>
+            <ol class="flex flex-col gap-3">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0">1</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Review Official Company Handbook</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Read company history, org chart, and core HR regulations on Google Sites.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0">2</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Sign Confidentiality &amp; PDPA Agreement</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Applicant phone numbers and emails must never leave internal HR systems.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-mono text-mono-sm shrink-0">3</span>
+                <div>
+                  <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Check Active Handover Records</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Review unfinished tasks transferred from the outgoing HR trainee.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+        </section>
+
+        <!-- Rules, Regulations, Policies & Guidelines -->
+        <section aria-labelledby="policies-heading" class="flex flex-col gap-4">
+          <h2 id="policies-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Core Policies &amp; Employee Guidelines</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">schedule</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Attendance, Leave &amp; Punctuality</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Standard check-in before 09:00. Sick leave, personal leave, and university exam leave for trainees require supervisor notification before 09:30 and supporting documentation.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">badge</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Code of Conduct &amp; Dress Code</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Smart casual corporate attire Monday through Thursday; Kantana polo or business-casual on Friday. Always wear your visitor/trainee ID badge inside studio and office zones.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">lock</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Data Privacy &amp; PDPA Compliance</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Candidate CVs, national ID copies, and criminal background results are strictly confidential. Never store applicant files on personal USB drives or public cloud folders.</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-2">
+              <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">support_agent</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Communication &amp; Escalation</h3>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Use official Kantana email templates for interview invitations. Escalate salary negotiations, BOI visa exceptions, or background check flags directly to the HR Manager.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const I18N = {
+      en: {
+        nav_dashboard: 'Dashboard',
+        nav_handbook: 'Company Handbook',
+        nav_recruitment: 'Recruitment Status',
+        nav_documents: 'Document Checklist & Workflow',
+        nav_handover: 'To-Do Lists & Handover',
+        user_role: 'HR Trainee · Authorized'
+      },
+      th: {
+        nav_dashboard: 'แดชบอร์ด',
+        nav_handbook: 'คู่มือบริษัทและระเบียบ',
+        nav_recruitment: 'สถานะผู้สมัครงาน',
+        nav_documents: 'เช็กลิสต์เอกสาร & Workflow',
+        nav_handover: 'รายการงานค้าง & ส่งมอบงาน',
+        user_role: 'นักศึกษาฝึกงาน HR · ได้รับอนุญาต'
+      }
+    };
+
+    function getLang() {
+      try { return localStorage.getItem('kantana_hr_lang') || 'th'; } catch (e) { return 'th'; }
+    }
+
+    function setLang(lang) {
+      try { localStorage.setItem('kantana_hr_lang', lang); } catch (e) {}
+      document.documentElement.lang = lang;
+      const dict = I18N[lang] || I18N.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const btnEn = document.getElementById('lang-btn-en');
+      const btnTh = document.getElementById('lang-btn-th');
+      if (btnEn && btnTh) {
+        btnEn.className = lang === 'en' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+        btnTh.className = lang === 'th' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+      }
+      const h1 = document.querySelector('main h1');
+      if (h1) h1.textContent = lang === 'th' ? 'คู่มือบริษัท ระเบียบ และแนะนำองค์กร' : 'Company Handbook';
+      const sub = document.querySelector('main header p.text-pretty');
+      if (sub) sub.textContent = lang === 'th' ? 'ข้อมูลแนะนำบริษัท Kantana Holdings กฎระเบียบ นโยบาย และแนวทางสำหรับนักศึกษาฝึกงาน HR' : 'Essential organizational overview, HR policies, and onboarding orientation for Kantana Holdings trainees.';
+      const cta = document.querySelector('main header a span[data-design-text-token="label-lg"]');
+      if (cta) cta.textContent = lang === 'th' ? 'เปิดคู่มือบริษัท (Google Sites)' : 'View Company Handbook';
+      const portalH = document.getElementById('official-portal-heading');
+      if (portalH) portalH.textContent = lang === 'th' ? 'ลิงก์อ้างอิงคู่มือบริษัทอย่างเป็นทางการ (Google Sites)' : 'Official Kantana Holdings Google Sites Portal';
+      const introH = document.getElementById('company-intro-heading');
+      if (introH) introH.textContent = lang === 'th' ? 'เกี่ยวกับ Kantana Holdings' : 'About Kantana Holdings';
+      const polH = document.getElementById('policies-heading');
+      if (polH) polH.textContent = lang === 'th' ? 'ระเบียบข้อบังคับและแนวทางปฏิบัติ' : 'Core Policies & Employee Guidelines';
+    }
+
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('hidden');
+      sidebar.classList.toggle('flex');
+      sidebar.classList.toggle('fixed');
+      sidebar.classList.toggle('inset-y-0');
+      sidebar.classList.toggle('left-0');
+      sidebar.classList.toggle('w-[260px]');
+      sidebar.classList.toggle('shadow-xl');
+    }
+
+    setLang(getLang());
+  </script>
+
+
+</body></html>

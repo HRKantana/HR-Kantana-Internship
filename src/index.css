@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-prism-yellow: #FCE300;
+  --color-prism-cyan: #00AEEF;
+  --color-prism-magenta: #EC008C;
+
+  --color-status-success: #14532D;
+  --color-status-success-bg: #DCFCE7;
+  --color-status-info: #00468B;
+  --color-status-info-bg: #E0EEFF;
+  --color-status-warning: #78350F;
+  --color-status-warning-bg: #FEF3C7;
+  --color-status-purple: #581C87;
+  --color-status-purple-bg: #F3E8FF;
+  --color-status-teal: #134E4A;
+  --color-status-teal-bg: #CCFBF1;
+  --color-status-danger: #7F1D1D;
+  --color-status-danger-bg: #FEE2E2;
+  --color-status-neutral: #374151;
+  --color-status-neutral-bg: #F3F4F6;
+
+  --color-light-primary: #00468B;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #00356B;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #4F607A;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #DCE7F7;
+  --color-light-on-secondary-container: #0E223D;
+  --color-light-tertiary: #9E005D;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFE6F2;
+  --color-light-on-tertiary-container: #4D002B;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #F7F9FC;
+  --color-light-on-background: #161B22;
+  --color-light-surface: #F7F9FC;
+  --color-light-surface-dim: #D5DBE3;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFF3F8;
+  --color-light-surface-container: #E8EDF4;
+  --color-light-surface-container-high: #E0E6EF;
+  --color-light-surface-container-highest: #D8DFE9;
+  --color-light-on-surface: #161B22;
+  --color-light-surface-variant: #DCE3EE;
+  --color-light-on-surface-variant: #424B57;
+  --color-light-outline: #717A87;
+  --color-light-outline-variant: #C3CBD6;
+  --color-light-inverse-surface: #232933;
+  --color-light-inverse-on-surface: #F1F4F8;
+  --color-light-inverse-primary: #9CC5FF;
+
+  --font-display: "Alata", "Noto Sans Thai", sans-serif;
+  --font-headline: "Alata", "Noto Sans Thai", sans-serif;
+  --font-title: "Instrument Sans", "Noto Sans Thai", sans-serif;
+  --font-body: "Instrument Sans", "Noto Sans Thai", sans-serif;
+  --font-label: "Instrument Sans", "Noto Sans Thai", sans-serif;
+  --font-mono: "Red Hat Mono", "Noto Sans Thai", monospace;
+}
+
+@layer base {
+  body {
+    font-family: "Instrument Sans", "Noto Sans Thai", sans-serif;
+    background-color: #F7F9FC;
+    color: #161B22;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

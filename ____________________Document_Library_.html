@@ -1,0 +1,795 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>คลังตัวอย่างเอกสาร (Document Library) — HR KANTANA Trainee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="afca8a87866a70c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'prism-yellow': '#FCE300',
+        'prism-cyan': '#00AEEF',
+        'prism-magenta': '#EC008C',
+        'status-success': '#14532D',
+        'status-success-bg': '#DCFCE7',
+        'status-info': '#00468B',
+        'status-info-bg': '#E0EEFF',
+        'status-warning': '#78350F',
+        'status-warning-bg': '#FEF3C7',
+        'status-purple': '#581C87',
+        'status-purple-bg': '#F3E8FF',
+        'status-teal': '#134E4A',
+        'status-teal-bg': '#CCFBF1',
+        'status-danger': '#7F1D1D',
+        'status-danger-bg': '#FEE2E2',
+        'status-neutral': '#374151',
+        'status-neutral-bg': '#F3F4F6',
+        'light-primary': '#00468B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00356B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7F7',
+        'light-on-secondary-container': '#0E223D',
+        'light-tertiary': '#9E005D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6F2',
+        'light-on-tertiary-container': '#4D002B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#161B22',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D5DBE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3F8',
+        'light-surface-container': '#E8EDF4',
+        'light-surface-container-high': '#E0E6EF',
+        'light-surface-container-highest': '#D8DFE9',
+        'light-on-surface': '#161B22',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#424B57',
+        'light-outline': '#717A87',
+        'light-outline-variant': '#C3CBD6',
+        'light-inverse-surface': '#232933',
+        'light-inverse-on-surface': '#F1F4F8',
+        'light-inverse-primary': '#9CC5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } body { font-family: 'Instrument Sans', 'Noto Sans Thai', sans-serif; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-8 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HR KANTANA Trainee</span>
+      </div>
+      <button type="button" onclick="toggleMobileSidebar()" aria-label="เปิดเมนูนำทาง" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-[260px] lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between z-40">
+      <div class="flex flex-col gap-6 p-5">
+        <div class="flex flex-col gap-3 px-1">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-11 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">HR KANTANA Trainee</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ฝ่ายทรัพยากรบุคคล Kantana</p>
+            </div>
+          </div>
+          <div class="h-0.5 w-full rounded-full bg-gradient-to-r from-prism-yellow via-prism-cyan to-prism-magenta" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="เมนูหลัก" class="flex flex-col gap-1.5">
+          <a href="../dashboard-th/DashboardTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">แดชบอร์ดหลัก</span>
+          </a>
+          <a href="../company-handbook-th/CompanyHandbookTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">คู่มือบริษัทและระเบียบ</span>
+          </a>
+          <a href="../recruitment-status-th/RecruitmentStatusTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">สถานะผู้สมัครงาน</span>
+          </a>
+          <a href="../document-checklist-th/DocumentChecklistTH.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">เช็กลิสต์เอกสาร &amp; Workflow</span>
+          </a>
+          <a href="../todo-handover-th/TodoHandoverTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">งานค้าง &amp; ส่งมอบงาน</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-outline-variant flex flex-col gap-3">
+        <div role="group" aria-label="สลับภาษา" class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <a href="../document-checklist/DocumentChecklist.html" class="py-1.5 rounded font-label text-label-md text-center text-light-on-surface-variant hover:text-light-on-surface transition-colors">EN</a>
+          <span class="py-1.5 rounded font-label text-label-md text-center bg-light-primary text-light-on-primary">ไทย</span>
+        </div>
+        <div class="flex items-center gap-3 p-3 rounded bg-light-surface-container-low">
+          <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-sm shrink-0">พพ</div>
+          <div class="min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">พิมพ์พลอย ส.</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">นักศึกษาฝึกงาน HR · มีสิทธิ์เข้าถึง</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <!-- Contextual Header -->
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-2">
+            <a href="../document-checklist-th/DocumentChecklistTH.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:underline w-fit">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">กลับไปหน้าเช็กลิสต์เอกสาร &amp; Workflow</span>
+            </a>
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary uppercase tracking-wider">โมดูล 3 · คลังตัวอย่างเอกสารอ้างอิง</p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">คลังตัวอย่างเอกสาร HR</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ค้นหาเอกสาร แยกตามหมวดหมู่ เปิดดูตัวอย่าง ดาวน์โหลดแบบฟอร์ม และสร้างเพิ่มเอกสารตัวอย่างสำหรับทีม HR</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <button type="button" onclick="openDocModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">note_add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">สร้างเอกสารตัวอย่าง</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Summary Bar + Info Callout (Inspired by reference) -->
+        <section class="flex flex-col gap-4" aria-label="สรุปคลังเอกสาร">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-11 h-11 rounded bg-status-success-bg text-status-success flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">folder_check_2</span>
+              </div>
+              <div>
+                <p id="summary-count" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">6 / 6 เอกสาร</p>
+                <p id="summary-sub" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ครอบคลุม 5 หมวดหมู่หลักของฝ่ายบุคคล Kantana Holdings</p>
+              </div>
+            </div>
+            <div class="flex-1 max-w-md w-full">
+              <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+                <div id="summary-bar" class="h-full bg-status-success rounded-full transition-all duration-300" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-light-secondary-container/40 border border-light-outline-variant rounded-md p-4 flex items-start gap-3">
+            <span class="material-symbols-outlined text-light-primary text-[22px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+            <div class="flex flex-col gap-0.5">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">วิธีใช้งานคลังตัวอย่างเอกสาร</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เลือกหมวดหมู่หรือพิมพ์คำค้นหาเพื่อหาแบบฟอร์มที่ต้องการ กด &#34;ดูตัวอย่าง&#34; เพื่อดูรูปแบบการกรอกที่ถูกต้อง หรือกด &#34;ดาวน์โหลดแบบฟอร์ม&#34; เพื่อนำไปใช้งานต่อ และสามารถกด &#34;สร้างเอกสารตัวอย่าง&#34; เพื่อเพิ่มไฟล์ใหม่เข้าคลังได้ทันที</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Search, Category Filter & View Toggle Bar (Inspired by SA-Document reference) -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4" aria-label="ค้นหาและจัดหมวดหมู่เอกสาร">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
+            <div class="md:col-span-4">
+              <label for="filter-category" class="sr-only">หมวดหมู่เอกสาร</label>
+              <select id="filter-category" onchange="renderLibrary()" class="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface">
+                <option value="ALL">หมวดหมู่ทั้งหมด</option>
+              </select>
+            </div>
+            <div class="md:col-span-5 relative">
+              <label for="search-doc" class="sr-only">ค้นหาชื่อเอกสาร</label>
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="search-doc" type="text" oninput="renderLibrary()" placeholder="ค้นหาชื่อเอกสาร รหัสเอกสาร หรือผู้กรอก..." class="w-full pl-10 pr-3 py-2.5 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface">
+            </div>
+            <div class="md:col-span-3 flex items-center justify-between md:justify-end gap-2">
+              <button type="button" onclick="resetFilters()" title="รีเซ็ตตัวกรอง" aria-label="รีเซ็ตตัวกรอง" class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center hover:bg-light-primary-container transition-colors shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+              </button>
+              <div role="group" aria-label="รูปแบบการแสดงผล" class="inline-flex rounded border border-light-outline-variant bg-light-surface-container-low p-1">
+                <button type="button" id="view-btn-card" onclick="setViewMode(&#39;card&#39;)" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">grid_view</span>
+                  <span>การ์ด</span>
+                </button>
+                <button type="button" id="view-btn-table" onclick="setViewMode(&#39;table&#39;)" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">table_rows</span>
+                  <span>ตาราง</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category Quick Pills + Add Category -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-light-outline-variant">
+            <div id="category-pills" class="flex flex-wrap items-center gap-2"></div>
+            <button type="button" onclick="addCategoryPrompt()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">create_new_folder</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">เพิ่มหมวดหมู่</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Document Cards Grid (Default View) -->
+        <section id="cards-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch" aria-label="รายการตัวอย่างเอกสารแบบการ์ด"></section>
+
+        <!-- Document Table View (Hidden by default) -->
+        <section id="table-container" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden" aria-label="รายการตัวอย่างเอกสารแบบตาราง">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant w-16">ลำดับ</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">เอกสาร</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">หมวดหมู่</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant">วันที่อัปโหลด</th>
+                  <th class="px-4 py-3 font-label text-label-md text-light-on-surface-variant text-right">ดาวน์โหลด / จัดการ</th>
+                </tr>
+              </thead>
+              <tbody id="table-body" class="divide-y divide-light-outline-variant"></tbody>
+            </table>
+          </div>
+          <div class="px-4 py-3 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between">
+            <span id="table-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">แสดง 0 รายการ</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kantana Holdings · HR Document Repository</span>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Create / Edit Sample Document Modal -->
+  <dialog id="doc-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-xl rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form onsubmit="saveDocument(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <div>
+          <h2 id="doc-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">สร้างเอกสารตัวอย่างใหม่</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เพิ่มแบบฟอร์มหรือไฟล์อ้างอิงเข้าคลังเอกสาร HR</p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;doc-modal&#39;).close()" aria-label="ปิดหน้าต่าง" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="hidden" id="doc-id">
+        <div>
+          <label for="doc-code" class="block font-label text-label-md mb-1">รหัสเอกสาร *</label>
+          <input id="doc-code" type="text" required placeholder="เช่น HR-REC-05" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md font-mono">
+        </div>
+        <div>
+          <label for="doc-category" class="block font-label text-label-md mb-1">หมวดหมู่เอกสาร *</label>
+          <select id="doc-category" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></select>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="doc-title" class="block font-label text-label-md mb-1">ชื่อเอกสารตัวอย่าง *</label>
+          <input id="doc-title" type="text" required placeholder="เช่น แบบฟอร์มประเมินผลการทดลองงาน 119 วัน" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="doc-owner" class="block font-label text-label-md mb-1">ผู้กรอก / ผู้ใช้งาน *</label>
+          <input id="doc-owner" type="text" required placeholder="เช่น ฝ่ายบุคคล / พนักงานใหม่" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="doc-format" class="block font-label text-label-md mb-1">ประเภทไฟล์แบบฟอร์ม</label>
+          <select id="doc-format" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+            <option value=".pdf">PDF (.pdf)</option>
+            <option value=".docx">Word (.docx)</option>
+            <option value=".xlsx">Excel (.xlsx)</option>
+          </select>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="doc-file" class="block font-label text-label-md mb-1">ชื่อไฟล์ตัวอย่างที่แนบ *</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="doc-file" type="text" required placeholder="เช่น Probation_Evaluation_2026.pdf" class="flex-1 px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md font-mono">
+            <label class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-low text-light-primary font-label text-label-md cursor-pointer hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload_file</span>
+              <span>เลือกไฟล์</span>
+              <input type="file" class="hidden" onchange="handleFileSelect(this)">
+            </label>
+          </div>
+        </div>
+        <div class="sm:col-span-2">
+          <label for="doc-guidelines" class="block font-label text-label-md mb-1">คำแนะนำในการกรอก / จัดทำ</label>
+          <textarea id="doc-guidelines" rows="2" placeholder="ระบุจุดที่ต้องตรวจสอบเป็นพิเศษ..." class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></textarea>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="document.getElementById(&#39;doc-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-lg">ยกเลิก</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">บันทึกเอกสารตัวอย่าง</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Preview Sample Document Modal -->
+  <dialog id="preview-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-lg rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+      <div>
+        <span id="preview-code" class="font-mono text-mono-sm text-light-primary uppercase"></span>
+        <h2 id="preview-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ตัวอย่างเอกสาร</h2>
+        <p id="preview-meta" class="font-body text-body-sm text-light-on-surface-variant mt-0.5"></p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;preview-modal&#39;).close()" aria-label="ปิดตัวอย่าง" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="preview-body" class="px-6 py-5 flex flex-col gap-4"></div>
+    <footer class="flex items-center justify-between gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" id="preview-download-btn" class="inline-flex items-center gap-1.5 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+        <span>ดาวน์โหลดแบบฟอร์ม</span>
+      </button>
+      <button type="button" onclick="document.getElementById(&#39;preview-modal&#39;).close()" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg">ปิดหน้าต่าง</button>
+    </footer>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 px-4 py-3 rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg"></div>
+
+  <script>
+    let categories = [
+      'เอกสารสรรหาบุคลากร',
+      'เอกสารพนักงานใหม่ (Onboarding)',
+      'สัญญาจ้างงาน',
+      'เอกสารตรวจประวัติอาชญากรรม',
+      'เอกสารพนักงานต่างชาติ / BOI'
+    ];
+
+    let documents = [
+      {
+        id: 1,
+        code: 'HR-REC-01',
+        title: 'แบบฟอร์มใบสมัครงานและข้อมูลผู้สมัครเบื้องต้น',
+        category: 'เอกสารสรรหาบุคลากร',
+        owner: 'ผู้สมัครงานกรอก / HR ตรวจสอบ',
+        file: 'Kantana_Application_Form_2026.pdf',
+        format: '.pdf',
+        updated: '10 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'ตรวจสอบการกรอกชื่อ-นามสกุล เบอร์โทรศัพท์ และอีเมลให้ครบถ้วนก่อนบันทึกเข้าตารางสถานะผู้สมัคร'
+      },
+      {
+        id: 2,
+        code: 'HR-REC-02',
+        title: 'แบบฟอร์มประเมินผลการสัมภาษณ์งาน (Scorecard)',
+        category: 'เอกสารสรรหาบุคลากร',
+        owner: 'หัวหน้าแผนก / ฝ่ายบุคคลร่วมประเมิน',
+        file: 'HR-REC-02_Interview_Scorecard.docx',
+        format: '.docx',
+        updated: '08 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'พิมพ์ 3 ชุดวางในห้องสัมภาษณ์ล่วงหน้า 15 นาที และสรุปคะแนนรวมหลังจบการสัมภาษณ์'
+      },
+      {
+        id: 3,
+        code: 'HR-CBC-01',
+        title: 'หนังสือยินยอมและยื่นตรวจประวัติอาชญากรรม',
+        category: 'เอกสารตรวจประวัติอาชญากรรม',
+        owner: 'ผู้สมัครงานลงนาม / HR ยื่นเรื่อง',
+        file: 'CBC_Consent_Sample_v2.pdf',
+        format: '.pdf',
+        updated: '09 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'ให้ผู้สมัครลงนามด้วยปากกาสีน้ำเงินทั้งภาษาไทยและภาษาอังกฤษ พร้อมแนบสำเนาบัตรประชาชนรับรองสำเนาถูกต้อง'
+      },
+      {
+        id: 4,
+        code: 'HR-CON-01',
+        title: 'สัญญาจ้างงานทดลองงาน 119 วัน (Kantana Holdings)',
+        category: 'สัญญาจ้างงาน',
+        owner: 'ฝ่ายบุคคลจัดทำ / ผู้จัดการ HR ลงนาม',
+        file: 'Kantana_Contract_2026.docx',
+        format: '.docx',
+        updated: '04 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'แก้ไขข้อความในวงเล็บให้ตรงกับตำแหน่ง เงินเดือน และวันเริ่มงานที่อนุมัติ พิมพ์ฉบับจริง 2 ชุด'
+      },
+      {
+        id: 5,
+        code: 'HR-ONB-01',
+        title: 'แบบฟอร์มขึ้นทะเบียนพนักงานใหม่และทำบัตรพนักงาน',
+        category: 'เอกสารพนักงานใหม่ (Onboarding)',
+        owner: 'พนักงานใหม่กรอกวันแรก',
+        file: 'HR-ONB-01_NewHire_Packet.pdf',
+        format: '.pdf',
+        updated: '02 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'ตรวจสอบชื่อหน้าสมุดบัญชีธนาคารให้ตรงกับบัตรประชาชนเพื่อใช้ในการโอนเงินเดือน'
+      },
+      {
+        id: 6,
+        code: 'HR-BOI-01',
+        title: 'เช็กลิสต์เอกสารต่อวีซ่าและ Work Permit (BOI)',
+        category: 'เอกสารพนักงานต่างชาติ / BOI',
+        owner: 'ฝ่ายบุคคล / พนักงานต่างชาติ',
+        file: 'BOI_Renewal_Checklist_2026.xlsx',
+        format: '.xlsx',
+        updated: '01 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน',
+        guidelines: 'ตรวจสอบอายุหนังสือเดินทางต้องเหลือไม่น้อยกว่า 6 เดือน และยื่นผ่านระบบ Single Window ก่อนหมดอายุ 30 วัน'
+      }
+    ];
+
+    let viewMode = 'card';
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function populateCategorySelects() {
+      const filterEl = document.getElementById('filter-category');
+      const currentFilter = filterEl.value || 'ALL';
+      filterEl.innerHTML = `<option value="ALL">หมวดหมู่ทั้งหมด (${documents.length})</option>` +
+        categories.map(c => {
+          const count = documents.filter(d => d.category === c).length;
+          return `<option value="${c}">${c} (${count})</option>`;
+        }).join('');
+      filterEl.value = categories.includes(currentFilter) || currentFilter === 'ALL' ? currentFilter : 'ALL';
+
+      const pillsEl = document.getElementById('category-pills');
+      const allCats = ['ALL', ...categories];
+      pillsEl.innerHTML = allCats.map(c => {
+        const active = filterEl.value === c;
+        const label = c === 'ALL' ? 'ทั้งหมด' : c;
+        return `<button type="button" onclick="selectCategory('${c.replace(/'/g, "\\'")}')" class="px-3 py-1 rounded-full font-label text-label-md transition-colors ${active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface'}">${label}</button>`;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      document.getElementById('filter-category').value = cat;
+      renderLibrary();
+    }
+
+    function resetFilters() {
+      document.getElementById('filter-category').value = 'ALL';
+      document.getElementById('search-doc').value = '';
+      renderLibrary();
+      showToast('รีเซ็ตตัวกรองเรียบร้อยแล้ว');
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      const cardBtn = document.getElementById('view-btn-card');
+      const tableBtn = document.getElementById('view-btn-table');
+      const cardsEl = document.getElementById('cards-container');
+      const tableEl = document.getElementById('table-container');
+
+      if (mode === 'card') {
+        cardBtn.className = 'inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary';
+        tableBtn.className = 'inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface';
+        cardsEl.classList.remove('hidden');
+        tableEl.classList.add('hidden');
+      } else {
+        tableBtn.className = 'inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary';
+        cardBtn.className = 'inline-flex items-center gap-1 px-2.5 py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface';
+        tableEl.classList.remove('hidden');
+        cardsEl.classList.add('hidden');
+      }
+    }
+
+    function addCategoryPrompt() {
+      const name = prompt('กรอกชื่อหมวดหมู่เอกสารใหม่:');
+      if (name && name.trim()) {
+        const trimmed = name.trim();
+        if (!categories.includes(trimmed)) {
+          categories.push(trimmed);
+          document.getElementById('filter-category').value = trimmed;
+          renderLibrary();
+          showToast(`เพิ่มหมวดหมู่ "${trimmed}" แล้ว`);
+        }
+      }
+    }
+
+    function getFilteredDocs() {
+      const cat = document.getElementById('filter-category').value;
+      const q = document.getElementById('search-doc').value.trim().toLowerCase();
+      return documents.filter(d => {
+        const matchCat = cat === 'ALL' || d.category === cat;
+        const matchQ = !q ||
+          d.title.toLowerCase().includes(q) ||
+          d.code.toLowerCase().includes(q) ||
+          d.category.toLowerCase().includes(q) ||
+          d.owner.toLowerCase().includes(q) ||
+          d.file.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+    }
+
+    function renderLibrary() {
+      populateCategorySelects();
+      const filtered = getFilteredDocs();
+
+      document.getElementById('summary-count').textContent = `${filtered.length} / ${documents.length} เอกสาร`;
+      document.getElementById('summary-sub').textContent = `ครอบคลุม ${categories.length} หมวดหมู่หลักของฝ่ายบุคคล Kantana Holdings`;
+      const pct = documents.length ? Math.round((filtered.length / documents.length) * 100) : 0;
+      document.getElementById('summary-bar').style.width = `${pct}%`;
+
+      const cardsEl = document.getElementById('cards-container');
+      const tableBody = document.getElementById('table-body');
+
+      if (filtered.length === 0) {
+        cardsEl.innerHTML = `
+          <div class="md:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-10 text-center flex flex-col items-center gap-3">
+            <span class="material-symbols-outlined text-[40px] text-light-on-surface-variant" aria-hidden="true">folder_off</span>
+            <p class="font-title text-title-md text-light-on-surface">ไม่พบเอกสารตัวอย่างที่ตรงกับการค้นหา</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">ลองเปลี่ยนคำค้นหา เลือกหมวดหมู่ทั้งหมด หรือกดปุ่มสร้างเอกสารตัวอย่างใหม่</p>
+          </div>
+        `;
+        tableBody.innerHTML = `
+          <tr>
+            <td colspan="5" class="px-4 py-8 text-center font-body text-body-md text-light-on-surface-variant">ไม่พบเอกสารตัวอย่างที่ตรงกับการค้นหา</td>
+          </tr>
+        `;
+        document.getElementById('table-count').textContent = 'แสดง 0 รายการ';
+        return;
+      }
+
+      cardsEl.innerHTML = filtered.map(d => {
+        const fileIcon = d.format === '.pdf' ? 'picture_as_pdf' : 'description';
+        const fileIconColor = d.format === '.pdf' ? 'text-status-danger' : 'text-light-primary';
+        return `
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4 hover:border-light-primary transition-colors">
+            <div class="flex flex-col gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-start gap-3">
+                  <div class="w-9 h-9 rounded bg-status-success-bg text-status-success flex items-center justify-center shrink-0 mt-0.5">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+                  </div>
+                  <div>
+                    <p class="font-mono text-mono-sm text-light-on-surface-variant">${d.code} · ${d.category}</p>
+                    <h3 class="font-title text-title-md text-light-on-surface mt-0.5">${d.title}</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5 flex items-center gap-1">
+                      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">edit_note</span>
+                      <span>${d.owner}</span>
+                    </p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-status-success-bg text-status-success font-label text-label-sm shrink-0">${d.status}</span>
+              </div>
+
+              <!-- Embedded File Box -->
+              <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant flex items-center gap-3">
+                <span class="material-symbols-outlined text-[24px] ${fileIconColor} shrink-0" aria-hidden="true">${fileIcon}</span>
+                <div class="min-w-0 flex-1">
+                  <button type="button" onclick="previewDoc(${d.id})" class="font-title text-title-sm text-light-primary hover:underline text-left truncate block w-full">${d.file}</button>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">อัปโหลดเมื่อ ${d.updated}</p>
+                </div>
+              </div>
+
+              <!-- Quick Links -->
+              <div class="flex flex-wrap items-center gap-4 text-label-md">
+                <button type="button" onclick="showToast('กำลังดาวน์โหลดแบบฟอร์ม ${d.file}')" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:underline">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+                  <span>ดาวน์โหลดแบบฟอร์ม (${d.format})</span>
+                </button>
+                <button type="button" onclick="previewDoc(${d.id})" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:underline">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+                  <span>ดูตัวอย่าง</span>
+                </button>
+              </div>
+            </div>
+
+            <footer class="flex items-center gap-2 pt-3 border-t border-light-outline-variant">
+              <button type="button" onclick="openDocModal(${d.id})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload</span>
+                <span>แก้ไข / เปลี่ยนไฟล์</span>
+              </button>
+              <button type="button" onclick="deleteDoc(${d.id})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface text-status-danger font-label text-label-md hover:bg-status-danger-bg">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                <span>ลบ</span>
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+
+      tableBody.innerHTML = filtered.map((d, idx) => `
+        <tr class="hover:bg-light-surface-container-low transition-colors">
+          <td class="px-4 py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums">${idx + 1}</td>
+          <td class="px-4 py-3">
+            <p class="font-title text-title-sm text-light-on-surface">${d.title}</p>
+            <p class="font-mono text-mono-sm text-light-primary">${d.code} · ${d.file}</p>
+          </td>
+          <td class="px-4 py-3 font-body text-body-sm text-light-on-surface-variant">${d.category}</td>
+          <td class="px-4 py-3 font-body text-body-sm text-light-on-surface-variant tabular-nums">${d.updated}</td>
+          <td class="px-4 py-3 text-right">
+            <div class="inline-flex items-center gap-2">
+              <button type="button" onclick="previewDoc(${d.id})" class="px-2.5 py-1 rounded border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-light-surface-container">ดูตัวอย่าง</button>
+              <button type="button" onclick="showToast('ดาวน์โหลด ${d.file} แล้ว')" class="px-2.5 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">ดาวน์โหลด</button>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('table-count').textContent = `แสดง ${filtered.length} จาก ${documents.length} รายการ`;
+    }
+
+    function openDocModal(id = null) {
+      document.getElementById('doc-category').innerHTML = categories.map(c => `<option value="${c}">${c}</option>`).join('');
+      const modalTitle = document.getElementById('doc-modal-title');
+      if (id) {
+        const d = documents.find(x => x.id === id);
+        if (!d) return;
+        modalTitle.textContent = 'แก้ไข / อัปเดตเอกสารตัวอย่าง';
+        document.getElementById('doc-id').value = d.id;
+        document.getElementById('doc-code').value = d.code;
+        document.getElementById('doc-category').value = d.category;
+        document.getElementById('doc-title').value = d.title;
+        document.getElementById('doc-owner').value = d.owner;
+        document.getElementById('doc-format').value = d.format;
+        document.getElementById('doc-file').value = d.file;
+        document.getElementById('doc-guidelines').value = d.guidelines;
+      } else {
+        modalTitle.textContent = 'สร้างเอกสารตัวอย่างใหม่';
+        document.getElementById('doc-id').value = '';
+        document.getElementById('doc-code').value = `HR-DOC-0${documents.length + 1}`;
+        document.getElementById('doc-title').value = '';
+        document.getElementById('doc-owner').value = 'ฝ่ายบุคคล / นักศึกษาฝึกงาน HR';
+        document.getElementById('doc-format').value = '.pdf';
+        document.getElementById('doc-file').value = '';
+        document.getElementById('doc-guidelines').value = '';
+      }
+      document.getElementById('doc-modal').showModal();
+    }
+
+    function handleFileSelect(input) {
+      if (input.files && input.files[0]) {
+        const name = input.files[0].name;
+        document.getElementById('doc-file').value = name;
+        if (name.endsWith('.docx') || name.endsWith('.doc')) document.getElementById('doc-format').value = '.docx';
+        else if (name.endsWith('.xlsx') || name.endsWith('.xls')) document.getElementById('doc-format').value = '.xlsx';
+        else document.getElementById('doc-format').value = '.pdf';
+      }
+    }
+
+    function saveDocument(e) {
+      e.preventDefault();
+      const idVal = document.getElementById('doc-id').value;
+      const payload = {
+        code: document.getElementById('doc-code').value.trim(),
+        category: document.getElementById('doc-category').value,
+        title: document.getElementById('doc-title').value.trim(),
+        owner: document.getElementById('doc-owner').value.trim(),
+        format: document.getElementById('doc-format').value,
+        file: document.getElementById('doc-file').value.trim(),
+        guidelines: document.getElementById('doc-guidelines').value.trim() || 'ตรวจสอบความถูกต้องของข้อมูลและลายมือชื่อก่อนจัดเก็บเข้าแฟ้ม HR',
+        updated: '11 ธ.ค. 2569',
+        status: 'พร้อมใช้งาน'
+      };
+
+      if (idVal) {
+        const idx = documents.findIndex(x => x.id === Number(idVal));
+        if (idx !== -1) documents[idx] = { ...documents[idx], ...payload };
+        showToast('อัปเดตเอกสารตัวอย่างเรียบร้อยแล้ว');
+      } else {
+        const nextId = documents.length ? Math.max(...documents.map(x => x.id)) + 1 : 1;
+        documents.unshift({ id: nextId, ...payload });
+        showToast('สร้างเอกสารตัวอย่างใหม่เข้าคลังแล้ว');
+      }
+      document.getElementById('doc-modal').close();
+      renderLibrary();
+    }
+
+    function deleteDoc(id) {
+      const d = documents.find(x => x.id === id);
+      if (!d) return;
+      documents = documents.filter(x => x.id !== id);
+      renderLibrary();
+      showToast(`ลบเอกสาร "${d.code}" แล้ว`);
+    }
+
+    function previewDoc(id) {
+      const d = documents.find(x => x.id === id);
+      if (!d) return;
+      document.getElementById('preview-code').textContent = `${d.code} · ${d.category}`;
+      document.getElementById('preview-title').textContent = d.title;
+      document.getElementById('preview-meta').textContent = `ไฟล์: ${d.file} · อัปเดตเมื่อ ${d.updated}`;
+      document.getElementById('preview-body').innerHTML = `
+        <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-2">
+          <p class="font-title text-title-sm text-light-on-surface">ผู้รับผิดชอบ / ผู้กรอกข้อมูล</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${d.owner}</p>
+          <p class="font-title text-title-sm text-light-on-surface mt-2">คำแนะนำการจัดเตรียม</p>
+          <p class="font-body text-body-md text-light-on-surface-variant">${d.guidelines}</p>
+        </div>
+        <div class="p-4 rounded border border-light-outline-variant bg-light-surface font-mono text-mono-sm text-light-on-surface flex flex-col gap-1">
+          <span>[ตัวอย่างโครงสร้างเอกสาร — KANTANA HOLDINGS CO., LTD.]</span>
+          <span>รหัสแบบฟอร์ม: ${d.code}</span>
+          <span>ชื่อไฟล์: ${d.file}</span>
+          <span>สถานะ: ${d.status}</span>
+        </div>
+      `;
+      document.getElementById('preview-download-btn').onclick = () => showToast(`กำลังดาวน์โหลด ${d.file}`);
+      document.getElementById('preview-modal').showModal();
+    }
+
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('hidden');
+      sidebar.classList.toggle('flex');
+      sidebar.classList.toggle('fixed');
+      sidebar.classList.toggle('inset-y-0');
+      sidebar.classList.toggle('left-0');
+      sidebar.classList.toggle('w-[260px]');
+      sidebar.classList.toggle('shadow-xl');
+    }
+
+    renderLibrary();
+  </script>
+
+
+</body></html>

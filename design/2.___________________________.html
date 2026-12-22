@@ -1,0 +1,549 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. สถานะผู้สมัครงาน — HR KANTANA Trainee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="afca8a87866a70c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'prism-yellow': '#FCE300',
+        'prism-cyan': '#00AEEF',
+        'prism-magenta': '#EC008C',
+        'status-success': '#14532D',
+        'status-success-bg': '#DCFCE7',
+        'status-info': '#00468B',
+        'status-info-bg': '#E0EEFF',
+        'status-warning': '#78350F',
+        'status-warning-bg': '#FEF3C7',
+        'status-purple': '#581C87',
+        'status-purple-bg': '#F3E8FF',
+        'status-teal': '#134E4A',
+        'status-teal-bg': '#CCFBF1',
+        'status-danger': '#7F1D1D',
+        'status-danger-bg': '#FEE2E2',
+        'status-neutral': '#374151',
+        'status-neutral-bg': '#F3F4F6',
+        'light-primary': '#00468B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00356B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7F7',
+        'light-on-secondary-container': '#0E223D',
+        'light-tertiary': '#9E005D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6F2',
+        'light-on-tertiary-container': '#4D002B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#161B22',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D5DBE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3F8',
+        'light-surface-container': '#E8EDF4',
+        'light-surface-container-high': '#E0E6EF',
+        'light-surface-container-highest': '#D8DFE9',
+        'light-on-surface': '#161B22',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#424B57',
+        'light-outline': '#717A87',
+        'light-outline-variant': '#C3CBD6',
+        'light-inverse-surface': '#232933',
+        'light-inverse-on-surface': '#F1F4F8',
+        'light-inverse-primary': '#9CC5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } body { font-family: 'Instrument Sans', 'Noto Sans Thai', sans-serif; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-8 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HR KANTANA Trainee</span>
+      </div>
+      <button type="button" onclick="toggleMobileSidebar()" aria-label="เปิดเมนูนำทาง" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-[260px] lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between z-40">
+      <div class="flex flex-col gap-6 p-5">
+        <div class="flex flex-col gap-3 px-1">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-11 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">HR KANTANA Trainee</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ฝ่ายทรัพยากรบุคคล Kantana</p>
+            </div>
+          </div>
+          <div class="h-0.5 w-full rounded-full bg-gradient-to-r from-prism-yellow via-prism-cyan to-prism-magenta" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="เมนูหลัก" class="flex flex-col gap-1.5">
+          <a href="../dashboard-th/DashboardTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">แดชบอร์ดหลัก</span>
+          </a>
+          <a href="../company-handbook-th/CompanyHandbookTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">คู่มือบริษัทและระเบียบ</span>
+          </a>
+          <a href="../recruitment-status-th/RecruitmentStatusTH.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">สถานะผู้สมัครงาน</span>
+          </a>
+          <a href="../document-checklist-th/DocumentChecklistTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">เช็กลิสต์เอกสาร &amp; Workflow</span>
+          </a>
+          <a href="../todo-handover-th/TodoHandoverTH.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">งานค้าง &amp; ส่งมอบงาน</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-outline-variant flex flex-col gap-3">
+        <div role="group" aria-label="สลับภาษา" class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <a href="../recruitment-status/RecruitmentStatus.html" class="py-1.5 rounded font-label text-label-md text-center text-light-on-surface-variant hover:text-light-on-surface transition-colors">EN</a>
+          <span class="py-1.5 rounded font-label text-label-md text-center bg-light-primary text-light-on-primary">ไทย</span>
+        </div>
+        <div class="flex items-center gap-3 p-3 rounded bg-light-surface-container-low">
+          <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-sm shrink-0">พพ</div>
+          <div class="min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">พิมพ์พลอย ส.</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">นักศึกษาฝึกงาน HR · มีสิทธิ์เข้าถึง</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-2">
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary uppercase tracking-wider">โมดูล 2 · Status of Application</p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">สถานะและข้อมูลผู้สมัครเข้างาน</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ตารางติดตามสถานะการสมัคร ช่องทางการติดต่อ และบันทึกการประสานงานสำหรับฝ่าย HR</p>
+          </div>
+          <div class="shrink-0">
+            <button type="button" onclick="openApplicantModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">เพิ่มผู้สมัครใหม่</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Privacy Notice -->
+        <div role="note" class="flex items-center justify-between gap-3 px-4 py-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-light-primary text-[18px] shrink-0" aria-hidden="true">shield_lock</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ข้อมูลเฉพาะเจ้าหน้าที่ฝ่ายบุคคล (HR) ที่ได้รับอนุญาตเท่านั้น — ข้อมูลที่แสดงเป็นข้อมูลตัวอย่างสมมติเพื่อใช้ในการทดสอบระบบ</p>
+          </div>
+        </div>
+
+        <!-- Search, Filter & Sort Toolbar -->
+        <section aria-label="ค้นหาและกรองผู้สมัคร" class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4">
+          <div class="md:col-span-5 relative">
+            <label for="search-input" class="sr-only">ค้นหาผู้สมัครตามชื่อหรือตำแหน่ง</label>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[18px] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="search-input" type="text" oninput="renderTable()" placeholder="ค้นหาจากชื่อ, ชื่อเล่น หรือตำแหน่งที่สมัคร..." class="w-full pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+          </div>
+          <div class="md:col-span-4">
+            <label for="status-filter" class="sr-only">กรองตามสถานะ</label>
+            <select id="status-filter" onchange="renderTable()" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+              <option value="ALL">ทุกสถานะการสมัคร</option>
+              <option value="ได้รับใบสมัครแล้ว">ได้รับใบสมัครแล้ว</option>
+              <option value="กำลังพิจารณา">กำลังพิจารณา</option>
+              <option value="ผ่านการคัดเลือกรอบแรก">ผ่านการคัดเลือกรอบแรก</option>
+              <option value="นัดสัมภาษณ์แล้ว">นัดสัมภาษณ์แล้ว</option>
+              <option value="รอการยืนยันเข้างาน">รอการยืนยันเข้างาน</option>
+              <option value="ยืนยันการจ้างงานแล้ว">ยืนยันการจ้างงานแล้ว</option>
+              <option value="ไม่ผ่านการคัดเลือก">ไม่ผ่านการคัดเลือก</option>
+              <option value="สละสิทธิ์">สละสิทธิ์</option>
+            </select>
+          </div>
+          <div class="md:col-span-3">
+            <label for="sort-select" class="sr-only">เรียงลำดับ</label>
+            <select id="sort-select" onchange="renderTable()" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+              <option value="updated-desc">เรียง: อัปเดตล่าสุด (ใหม่สุด)</option>
+              <option value="updated-asc">เรียง: อัปเดตล่าสุด (เก่าสุด)</option>
+              <option value="applied-desc">เรียง: วันที่สมัคร (ใหม่สุด)</option>
+              <option value="applied-asc">เรียง: วันที่สมัคร (เก่าสุด)</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Table -->
+        <section aria-label="ตารางสถานะผู้สมัครงาน" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[1060px]">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant w-12"><span data-design-text-token="label-md" class="font-label text-label-md">ลำดับ</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">ชื่อ-นามสกุลผู้สมัคร</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">ชื่อเล่น</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">ตำแหน่งที่สมัคร</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">สถานะการสมัคร</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">เบอร์โทรศัพท์</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">อีเมล</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">หมายเหตุเพิ่มเติม</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">อัปเดตล่าสุด</span></th>
+                  <th scope="col" class="px-4 py-3 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">จัดการ</span></th>
+                </tr>
+              </thead>
+              <tbody id="applicants-tbody" class="divide-y divide-light-outline-variant"></tbody>
+            </table>
+          </div>
+          <div id="empty-state" class="hidden py-12 px-6 text-center">
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ไม่พบข้อมูลผู้สมัครที่ตรงกับเงื่อนไข</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">ลองเปลี่ยนคำค้นหาหรือตัวกรองสถานะใหม่อีกครั้ง</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Add / Edit Modal -->
+  <dialog id="applicant-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-xl rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form id="applicant-form" onsubmit="saveApplicant(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <div>
+          <h2 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เพิ่มผู้สมัครใหม่</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">ระบบจะบันทึกวันที่อัปเดตล่าสุดให้อัตโนมัติเมื่อกดบันทึก</p>
+        </div>
+        <button type="button" onclick="closeApplicantModal()" aria-label="ปิดหน้าต่าง" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="hidden" id="field-id">
+        <div class="sm:col-span-2">
+          <label for="field-fullname" class="block font-label text-label-md mb-1">คำนำหน้า ชื่อ-นามสกุล *</label>
+          <input id="field-fullname" type="text" required placeholder="เช่น นาย ณัฐวัฒน์ ชัยพร" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="field-nickname" class="block font-label text-label-md mb-1">ชื่อเล่น *</label>
+          <input id="field-nickname" type="text" required placeholder="เช่น อเล็กซ์" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="field-position" class="block font-label text-label-md mb-1">ตำแหน่งที่สมัคร *</label>
+          <input id="field-position" type="text" required placeholder="เช่น นักวิเคราะห์การเงิน" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="field-status" class="block font-label text-label-md mb-1">สถานะการสมัคร *</label>
+          <select id="field-status" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+            <option value="ได้รับใบสมัครแล้ว">ได้รับใบสมัครแล้ว</option>
+            <option value="กำลังพิจารณา">กำลังพิจารณา</option>
+            <option value="ผ่านการคัดเลือกรอบแรก">ผ่านการคัดเลือกรอบแรก</option>
+            <option value="นัดสัมภาษณ์แล้ว">นัดสัมภาษณ์แล้ว</option>
+            <option value="รอการยืนยันเข้างาน">รอการยืนยันเข้างาน</option>
+            <option value="ยืนยันการจ้างงานแล้ว">ยืนยันการจ้างงานแล้ว</option>
+            <option value="ไม่ผ่านการคัดเลือก">ไม่ผ่านการคัดเลือก</option>
+            <option value="สละสิทธิ์">สละสิทธิ์</option>
+          </select>
+        </div>
+        <div>
+          <label for="field-phone" class="block font-label text-label-md mb-1">เบอร์โทรศัพท์ *</label>
+          <input id="field-phone" type="text" required placeholder="เช่น 08X-XXX-XXXX" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="field-email" class="block font-label text-label-md mb-1">อีเมล *</label>
+          <input id="field-email" type="email" required placeholder="เช่น sample@email.org" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="field-notes" class="block font-label text-label-md mb-1">หมายเหตุเพิ่มเติม</label>
+          <textarea id="field-notes" rows="2" placeholder="บันทึกการนัดหมายหรือข้อมูลที่ต้องติดตาม..." class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></textarea>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="closeApplicantModal()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label"><span data-design-text-token="label-lg" class="font-label text-label-lg">ยกเลิก</span></button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label"><span data-design-text-token="label-lg" class="font-label text-label-lg">บันทึกข้อมูล</span></button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Delete Dialog -->
+  <dialog id="delete-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="w-full max-w-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <header class="px-6 pt-6 pb-2">
+      <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ยืนยันการลบข้อมูลผู้สมัคร?</h2>
+    </header>
+    <div class="px-6 pb-5">
+      <p id="delete-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">คุณแน่ใจหรือไม่ว่าต้องการลบรายชื่อนี้ออกจากตาราง?</p>
+    </div>
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;delete-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label"><span data-design-text-token="label-lg" class="font-label text-label-lg">ยกเลิก</span></button>
+      <button type="button" onclick="confirmDelete()" class="px-4 py-2 rounded bg-light-error text-light-on-error font-label"><span data-design-text-token="label-lg" class="font-label text-label-lg">ลบข้อมูล</span></button>
+    </footer>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 px-4 py-3 rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg"></div>
+
+  <script>
+    const STORAGE_KEY = 'kantana_hr_applicants_th_v1';
+    const defaultApplicants = [
+      { id: 1, fullName: 'นาย ณัฐวัฒน์ ชัยพร', nickname: 'อเล็กซ์', position: 'นักวิเคราะห์การเงิน', status: 'รอการยืนยันเข้างาน', phone: '081-442-9104', email: 'nattawat.c@samplemail.org', notes: 'ส่ง Offer แล้ว 09 ธ.ค. รอโทรยืนยันวันเริ่มงาน', appliedDate: '2026-12-01', lastUpdated: '2026-12-11' },
+      { id: 2, fullName: 'นางสาว พิมพ์ชนก วงศ์สุวรรณ', nickname: 'เมย์', position: 'เจ้าหน้าที่ธุรการ', status: 'นัดสัมภาษณ์แล้ว', phone: '089-715-3028', email: 'pimchanok.w@samplemail.org', notes: 'นัดสัมภาษณ์ 14 ธ.ค. เวลา 14:00 น. ห้อง 4B', appliedDate: '2026-12-03', lastUpdated: '2026-12-10' },
+      { id: 3, fullName: 'นาย กฤต ธนสมบัติ', nickname: 'บีม', position: 'IT Support', status: 'ยืนยันการจ้างงานแล้ว', phone: '092-380-4419', email: 'krit.t@samplemail.org', notes: 'เริ่มงาน 05 ม.ค. 2570 กำลังตรวจประวัติอาชญากรรม', appliedDate: '2026-11-24', lastUpdated: '2026-12-09' },
+      { id: 4, fullName: 'นางสาว สุภาภรณ์ รัตนกุล', nickname: 'เฟิร์น', position: 'นักศึกษาฝึกงาน HR', status: 'ผ่านการคัดเลือกรอบแรก', phone: '086-519-8820', email: 'supaporn.r@samplemail.org', notes: 'มีประสบการณ์กิจกรรมชมรม HR มหาวิทยาลัย', appliedDate: '2026-12-05', lastUpdated: '2026-12-08' },
+      { id: 5, fullName: 'นาย ธนพงศ์ ศรีใส', nickname: 'ต้น', position: 'พนักงานบัญชี', status: 'กำลังพิจารณา', phone: '095-601-7732', email: 'thanapong.s@samplemail.org', notes: 'รอผู้จัดการฝ่ายบัญชีคัดกรองเรซูเม่', appliedDate: '2026-12-07', lastUpdated: '2026-12-08' },
+      { id: 6, fullName: 'นางสาว ชุติมา กิตติศักดิ์', nickname: 'พลอย', position: 'เจ้าหน้าที่ประสานงาน HR', status: 'ได้รับใบสมัครแล้ว', phone: '084-902-1156', email: 'chutima.k@samplemail.org', notes: 'ส่งเอกสารสมัครผ่านเว็บไซต์บริษัท', appliedDate: '2026-12-10', lastUpdated: '2026-12-10' }
+    ];
+
+    let applicants = [];
+    let pendingDeleteId = null;
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        applicants = raw ? JSON.parse(raw) : [...defaultApplicants];
+      } catch (e) {
+        applicants = [...defaultApplicants];
+      }
+    }
+
+    function persistData() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(applicants)); } catch (e) {}
+    }
+
+    function getStatusBadge(status) {
+      const map = {
+        'ได้รับใบสมัครแล้ว': { cls: 'bg-status-neutral-bg text-status-neutral', label: 'ได้รับใบสมัครแล้ว' },
+        'กำลังพิจารณา': { cls: 'bg-status-purple-bg text-status-purple', label: 'กำลังพิจารณา' },
+        'ผ่านการคัดเลือกรอบแรก': { cls: 'bg-status-teal-bg text-status-teal', label: 'ผ่านการคัดเลือกรอบแรก' },
+        'นัดสัมภาษณ์แล้ว': { cls: 'bg-status-info-bg text-status-info', label: 'นัดสัมภาษณ์แล้ว 🔵' },
+        'รอการยืนยันเข้างาน': { cls: 'bg-status-warning-bg text-status-warning', label: 'รอการยืนยันเข้างาน 🟡' },
+        'ยืนยันการจ้างงานแล้ว': { cls: 'bg-status-success-bg text-status-success', label: 'ยืนยันการจ้างงานแล้ว 🟢' },
+        'ไม่ผ่านการคัดเลือก': { cls: 'bg-status-danger-bg text-status-danger', label: 'ไม่ผ่านการคัดเลือก' },
+        'สละสิทธิ์': { cls: 'bg-status-neutral-bg text-status-neutral', label: 'สละสิทธิ์' }
+      };
+      return map[status] || { cls: 'bg-status-neutral-bg text-status-neutral', label: status };
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function renderTable() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const sf = document.getElementById('status-filter').value;
+      const sortVal = document.getElementById('sort-select').value;
+
+      let filtered = applicants.filter(a => {
+        const matchQ = !q || a.fullName.toLowerCase().includes(q) || a.nickname.toLowerCase().includes(q) || a.position.toLowerCase().includes(q);
+        const matchS = sf === 'ALL' || a.status === sf;
+        return matchQ && matchS;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortVal === 'updated-desc') return b.lastUpdated.localeCompare(a.lastUpdated);
+        if (sortVal === 'updated-asc') return a.lastUpdated.localeCompare(b.lastUpdated);
+        if (sortVal === 'applied-desc') return b.appliedDate.localeCompare(a.appliedDate);
+        return a.appliedDate.localeCompare(b.appliedDate);
+      });
+
+      const tbody = document.getElementById('applicants-tbody');
+      const empty = document.getElementById('empty-state');
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      tbody.innerHTML = filtered.map((a, idx) => {
+        const badge = getStatusBadge(a.status);
+        return `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <td class="px-4 py-3.5 tabular-nums"><span class="font-mono text-mono-md text-light-on-surface-variant">${String(idx + 1).padStart(2, '0')}</span></td>
+            <td class="px-4 py-3.5"><span class="font-body text-body-md font-medium text-light-on-surface">${escapeHtml(a.fullName)}</span></td>
+            <td class="px-4 py-3.5"><span class="font-body text-body-md text-light-on-surface-variant">${escapeHtml(a.nickname)}</span></td>
+            <td class="px-4 py-3.5"><span class="font-body text-body-md text-light-on-surface">${escapeHtml(a.position)}</span></td>
+            <td class="px-4 py-3.5"><span class="inline-flex items-center px-2.5 py-1 rounded-full font-label text-label-sm ${badge.cls}">${escapeHtml(badge.label)}</span></td>
+            <td class="px-4 py-3.5 tabular-nums"><span class="font-mono text-mono-md text-light-on-surface-variant">${escapeHtml(a.phone)}</span></td>
+            <td class="px-4 py-3.5"><span class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(a.email)}</span></td>
+            <td class="px-4 py-3.5 max-w-[200px]"><span class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(a.notes || '—')}</span></td>
+            <td class="px-4 py-3.5 tabular-nums"><span class="font-mono text-mono-md text-light-on-surface-variant">${escapeHtml(a.lastUpdated)}</span></td>
+            <td class="px-4 py-3.5 text-right whitespace-nowrap">
+              <button type="button" onclick="openApplicantModal(${a.id})" aria-label="แก้ไข" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-primary hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span></button>
+              <button type="button" onclick="askDelete(${a.id})" aria-label="ลบ" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-error hover:bg-light-error-container"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span></button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function openApplicantModal(id) {
+      const form = document.getElementById('applicant-form');
+      form.reset();
+      if (id) {
+        const a = applicants.find(x => x.id === id);
+        if (!a) return;
+        document.getElementById('modal-title').textContent = 'แก้ไขข้อมูลผู้สมัคร';
+        document.getElementById('field-id').value = a.id;
+        document.getElementById('field-fullname').value = a.fullName;
+        document.getElementById('field-nickname').value = a.nickname;
+        document.getElementById('field-position').value = a.position;
+        document.getElementById('field-status').value = a.status;
+        document.getElementById('field-phone').value = a.phone;
+        document.getElementById('field-email').value = a.email;
+        document.getElementById('field-notes').value = a.notes;
+      } else {
+        document.getElementById('modal-title').textContent = 'เพิ่มผู้สมัครใหม่';
+        document.getElementById('field-id').value = '';
+      }
+      document.getElementById('applicant-modal').showModal();
+    }
+
+    function closeApplicantModal() {
+      document.getElementById('applicant-modal').close();
+    }
+
+    function saveApplicant(e) {
+      e.preventDefault();
+      const idVal = document.getElementById('field-id').value;
+      const today = new Date().toISOString().slice(0, 10);
+      const record = {
+        fullName: document.getElementById('field-fullname').value.trim(),
+        nickname: document.getElementById('field-nickname').value.trim(),
+        position: document.getElementById('field-position').value.trim(),
+        status: document.getElementById('field-status').value,
+        phone: document.getElementById('field-phone').value.trim(),
+        email: document.getElementById('field-email').value.trim(),
+        notes: document.getElementById('field-notes').value.trim(),
+        lastUpdated: today
+      };
+      if (idVal) {
+        const idx = applicants.findIndex(x => x.id === Number(idVal));
+        if (idx > -1) applicants[idx] = { ...applicants[idx], ...record };
+        showToast('อัปเดตข้อมูลผู้สมัครเรียบร้อยแล้ว');
+      } else {
+        const nextId = applicants.length ? Math.max(...applicants.map(x => x.id)) + 1 : 1;
+        applicants.unshift({ id: nextId, appliedDate: today, ...record });
+        showToast('เพิ่มผู้สมัครใหม่เรียบร้อยแล้ว');
+      }
+      persistData();
+      closeApplicantModal();
+      renderTable();
+    }
+
+    function askDelete(id) {
+      pendingDeleteId = id;
+      const a = applicants.find(x => x.id === id);
+      document.getElementById('delete-desc').textContent = a ? `ต้องการลบรายชื่อ "${a.fullName}" ออกจากตารางหรือไม่?` : 'ต้องการลบรายการนี้หรือไม่?';
+      document.getElementById('delete-modal').showModal();
+    }
+
+    function confirmDelete() {
+      if (pendingDeleteId !== null) {
+        applicants = applicants.filter(x => x.id !== pendingDeleteId);
+        persistData();
+        renderTable();
+        showToast('ลบข้อมูลผู้สมัครแล้ว');
+        pendingDeleteId = null;
+      }
+      document.getElementById('delete-modal').close();
+    }
+
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('hidden');
+      sidebar.classList.toggle('flex');
+      sidebar.classList.toggle('fixed');
+      sidebar.classList.toggle('inset-y-0');
+      sidebar.classList.toggle('left-0');
+      sidebar.classList.toggle('w-[260px]');
+      sidebar.classList.toggle('shadow-xl');
+    }
+
+    loadData();
+    renderTable();
+  </script>
+
+
+</body></html>

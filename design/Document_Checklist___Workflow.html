@@ -1,0 +1,820 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Checklist &amp; Workflow — HR KANTANA Trainee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="afca8a87866a70c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'prism-yellow': '#FCE300',
+        'prism-cyan': '#00AEEF',
+        'prism-magenta': '#EC008C',
+        'status-success': '#14532D',
+        'status-success-bg': '#DCFCE7',
+        'status-info': '#00468B',
+        'status-info-bg': '#E0EEFF',
+        'status-warning': '#78350F',
+        'status-warning-bg': '#FEF3C7',
+        'status-purple': '#581C87',
+        'status-purple-bg': '#F3E8FF',
+        'status-teal': '#134E4A',
+        'status-teal-bg': '#CCFBF1',
+        'status-danger': '#7F1D1D',
+        'status-danger-bg': '#FEE2E2',
+        'status-neutral': '#374151',
+        'status-neutral-bg': '#F3F4F6',
+        'light-primary': '#00468B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00356B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7F7',
+        'light-on-secondary-container': '#0E223D',
+        'light-tertiary': '#9E005D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6F2',
+        'light-on-tertiary-container': '#4D002B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#161B22',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D5DBE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3F8',
+        'light-surface-container': '#E8EDF4',
+        'light-surface-container-high': '#E0E6EF',
+        'light-surface-container-highest': '#D8DFE9',
+        'light-on-surface': '#161B22',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#424B57',
+        'light-outline': '#717A87',
+        'light-outline-variant': '#C3CBD6',
+        'light-inverse-surface': '#232933',
+        'light-inverse-on-surface': '#F1F4F8',
+        'light-inverse-primary': '#9CC5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-8 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HR KANTANA Trainee</span>
+      </div>
+      <button type="button" onclick="toggleMobileSidebar()" aria-label="Toggle navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-[260px] lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between z-40">
+      <div class="flex flex-col gap-6 p-5">
+        <div class="flex flex-col gap-3 px-1">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-11 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">HR KANTANA Trainee</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kantana Holdings HR</p>
+            </div>
+          </div>
+          <div class="h-0.5 w-full rounded-full bg-gradient-to-r from-prism-yellow via-prism-cyan to-prism-magenta" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-i18n="nav_dashboard" data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="../company-handbook/CompanyHandbook.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-i18n="nav_handbook" data-design-text-token="label-lg" class="font-label text-label-lg">Company Handbook</span>
+          </a>
+          <a href="../recruitment-status/RecruitmentStatus.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            <span data-i18n="nav_recruitment" data-design-text-token="label-lg" class="font-label text-label-lg">Recruitment Status</span>
+          </a>
+          <a href="../document-checklist/DocumentChecklist.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-i18n="nav_documents" data-design-text-token="label-lg" class="font-label text-label-lg">Document Checklist &amp; Workflow</span>
+          </a>
+          <a href="../todo-handover/TodoHandover.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+            <span data-i18n="nav_handover" data-design-text-token="label-lg" class="font-label text-label-lg">To-Do Lists &amp; Handover</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-outline-variant flex flex-col gap-3">
+        <div role="group" aria-label="Language switcher" class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" id="lang-btn-en" onclick="setLang(&#39;en&#39;)" class="py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">EN</button>
+          <button type="button" id="lang-btn-th" onclick="setLang(&#39;th&#39;)" class="py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors">ไทย</button>
+        </div>
+        <div class="flex items-center gap-3 p-3 rounded bg-light-surface-container-low">
+          <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-sm shrink-0">PS</div>
+          <div class="min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Pimploy S.</p>
+            <p data-i18n="user_role" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">HR Trainee · Authorized</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-2">
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary uppercase tracking-wider">Module 3 · Standard Operating Procedures</p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">Document Checklist &amp; Workflow</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Standardized HR document preparation checklists, reference templates, and step-by-step workflows.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" onclick="openChecklistModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_task</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add Checklist Item</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Sub-navigation Tabs -->
+        <div role="tablist" aria-label="Document module sections" class="flex flex-wrap items-center gap-2 border-b border-light-outline-variant pb-3">
+          <button type="button" role="tab" id="tab-btn-checklist" aria-selected="true" onclick="switchTab(&#39;checklist&#39;)" class="px-4 py-2 rounded font-label text-label-lg bg-light-primary text-light-on-primary transition-colors">Document Checklist</button>
+          <button type="button" role="tab" id="tab-btn-references" aria-selected="false" onclick="switchTab(&#39;references&#39;)" class="px-4 py-2 rounded font-label text-label-lg bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors">Document Examples &amp; References</button>
+          <button type="button" role="tab" id="tab-btn-workflow" aria-selected="false" onclick="switchTab(&#39;workflow&#39;)" class="px-4 py-2 rounded font-label text-label-lg bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors">Workflow System</button>
+        </div>
+
+        <!-- TAB 1: Document Categories & Checklist -->
+        <section id="panel-checklist" role="tabpanel" aria-labelledby="tab-btn-checklist" class="flex flex-col gap-6">
+          <!-- Overall Progress Card -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex flex-col gap-1 flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Overall Checklist Completion</h2>
+                <span id="progress-label" class="font-mono text-mono-md text-light-primary tabular-nums">0 / 0 Completed (0%)</span>
+              </div>
+              <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden mt-1">
+                <div id="progress-bar" class="h-full bg-light-primary rounded-full transition-all duration-300" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <select id="checklist-status-filter" onchange="renderChecklist()" aria-label="Filter checklist by completion" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+                <option value="ALL">All Items</option>
+                <option value="INCOMPLETE">Incomplete Only</option>
+                <option value="COMPLETED">Completed Only</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Category Pills -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div id="category-pills" class="flex flex-wrap items-center gap-2">
+              <!-- Populated by JS -->
+            </div>
+            <button type="button" onclick="addCategoryPrompt()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">create_new_folder</span>
+              <span>New Category</span>
+            </button>
+          </div>
+
+          <!-- Checklist Items -->
+          <div id="checklist-items" class="grid grid-cols-1 gap-4">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- TAB 2: Document Examples & References -->
+        <section id="panel-references" role="tabpanel" aria-labelledby="tab-btn-references" class="hidden flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Authorized Sample Documents &amp; Templates</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Refer to previously prepared examples instead of starting from scratch.</p>
+            </div>
+            <button type="button" onclick="openUploadRefModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-lg hover:bg-light-surface-container-low shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload_file</span>
+              <span>Attach Reference</span>
+            </button>
+          </div>
+
+          <div id="references-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+
+        <!-- TAB 3: Workflow System -->
+        <section id="panel-workflow" role="tabpanel" aria-labelledby="tab-btn-workflow" class="hidden flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg">
+            <div class="flex flex-col gap-1">
+              <label for="workflow-select" class="font-label text-label-md text-light-on-surface-variant">Select HR Process Workflow</label>
+              <select id="workflow-select" onchange="renderWorkflow()" class="px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-title-sm font-title text-light-on-surface">
+                <option value="criminal">Criminal Background Check Workflow</option>
+                <option value="onboarding">New Employee Onboarding Workflow</option>
+              </select>
+            </div>
+            <button type="button" onclick="openWorkflowStepModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+              <span>Add Workflow Step</span>
+            </button>
+          </div>
+
+          <div id="workflow-steps" class="flex flex-col gap-4">
+            <!-- Populated by JS -->
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Add / Edit Checklist Item Modal -->
+  <dialog id="checklist-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-xl rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form onsubmit="saveChecklistItem(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <h2 id="cl-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Add Checklist Item</h2>
+        <button type="button" onclick="document.getElementById(&#39;checklist-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="hidden" id="cl-id">
+        <div class="sm:col-span-2">
+          <label for="cl-name" class="block font-label text-label-md mb-1">Document or Task Name *</label>
+          <input id="cl-name" type="text" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="cl-category" class="block font-label text-label-md mb-1">Category *</label>
+          <select id="cl-category" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></select>
+        </div>
+        <div>
+          <label for="cl-owner" class="block font-label text-label-md mb-1">Responsible Person *</label>
+          <input id="cl-owner" type="text" required placeholder="e.g. Pimploy S." class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="cl-desc" class="block font-label text-label-md mb-1">Document Description *</label>
+          <input id="cl-desc" type="text" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="cl-required" class="block font-label text-label-md mb-1">Required Documents *</label>
+          <input id="cl-required" type="text" required placeholder="e.g. Signed consent form, ID card copy" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="cl-instructions" class="block font-label text-label-md mb-1">Preparation Instructions</label>
+          <textarea id="cl-instructions" rows="2" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></textarea>
+        </div>
+        <div>
+          <label for="cl-ref" class="block font-label text-label-md mb-1">Reference Example</label>
+          <input id="cl-ref" type="text" placeholder="e.g. Form-HR-04.pdf" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="cl-notes" class="block font-label text-label-md mb-1">Additional Notes</label>
+          <input id="cl-notes" type="text" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="document.getElementById(&#39;checklist-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label">Save Item</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Document Preview Modal -->
+  <dialog id="preview-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-lg rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+      <div>
+        <h2 id="preview-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Document Preview</h2>
+        <p id="preview-meta" class="font-mono text-mono-sm text-light-on-surface-variant mt-0.5"></p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;preview-modal&#39;).close()" aria-label="Close preview" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="preview-body" class="px-6 py-5 flex flex-col gap-3"></div>
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;preview-modal&#39;).close()" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label">Close Preview</button>
+    </footer>
+  </dialog>
+
+  <!-- Add Reference Modal -->
+  <dialog id="ref-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-lg rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form onsubmit="saveReference(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Attach Reference Document</h2>
+        <button type="button" onclick="document.getElementById(&#39;ref-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="px-6 py-5 flex flex-col gap-4">
+        <div>
+          <label for="ref-name" class="block font-label text-label-md mb-1">Document Name *</label>
+          <input id="ref-name" type="text" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="ref-purpose" class="block font-label text-label-md mb-1">Document Purpose *</label>
+          <input id="ref-purpose" type="text" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="ref-file" class="block font-label text-label-md mb-1">Sample Document or Template *</label>
+          <input id="ref-file" type="text" required placeholder="e.g. Kantana_Offer_Template_v3.docx" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="ref-guide" class="block font-label text-label-md mb-1">Preparation Guidelines *</label>
+          <textarea id="ref-guide" rows="2" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></textarea>
+        </div>
+        <div>
+          <label for="ref-notes" class="block font-label text-label-md mb-1">Important Notes</label>
+          <input id="ref-notes" type="text" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="document.getElementById(&#39;ref-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label">Save Reference</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Add Workflow Step Modal -->
+  <dialog id="wf-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="w-full max-w-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form onsubmit="saveWorkflowStep(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Add Workflow Step</h2>
+        <button type="button" onclick="document.getElementById(&#39;wf-modal&#39;).close()" aria-label="Close dialog" class="w-8 h-8 rounded flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="px-6 py-5 flex flex-col gap-4">
+        <div>
+          <label for="wf-step-title" class="block font-label text-label-md mb-1">Step Title *</label>
+          <input id="wf-step-title" type="text" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md">
+        </div>
+        <div>
+          <label for="wf-step-desc" class="block font-label text-label-md mb-1">Instructions *</label>
+          <textarea id="wf-step-desc" rows="2" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md"></textarea>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="document.getElementById(&#39;wf-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-label">Cancel</button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label">Add Step</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 px-4 py-3 rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg"></div>
+
+  <script>
+    let categories = [
+      'Recruitment Documents',
+      'Employee Onboarding Documents',
+      'Employment Contracts',
+      'Criminal Background Check Documents',
+      'Foreign Employee / BOI Documents',
+      'Internal HR Administration'
+    ];
+    let activeCategory = 'ALL';
+
+    let checklistItems = [
+      { id: 1, category: 'Recruitment Documents', name: 'Interview Evaluation Packet', desc: 'Scorecard and candidate CV set for panel interviewers.', required: 'Updated CV, HR Screening Notes, Scoring Sheet', instructions: 'Print 3 copies and place in Room 4B 15 minutes before interview.', owner: 'Pimploy S.', status: 'Completed', ref: 'HR-REC-02_Scorecard.pdf', notes: 'Updated for Q4.' },
+      { id: 2, category: 'Employee Onboarding Documents', name: 'New Hire Welcome & ID Badge Form', desc: 'Collects personal details for payroll, SSO, and access card.', required: 'National ID copy, House Registration, 2x1" Photo, Bank Book', instructions: 'Verify ID signature matches bank account name before filing.', owner: 'Pimploy S.', status: 'Pending', ref: 'HR-ONB-01_Checklist.pdf', notes: 'Due for Krit T. on 05 Jan.' },
+      { id: 3, category: 'Employment Contracts', name: 'Probation Employment Agreement', desc: '119-day probation contract for full-time corporate staff.', required: 'Approved Offer Letter, Salary Breakdown, JD', instructions: 'Prepare 2 original copies for HR Manager and employee signatures.', owner: 'Kanya R.', status: 'Completed', ref: 'Kantana_Contract_2026.docx', notes: 'Legal approved.' },
+      { id: 4, category: 'Criminal Background Check Documents', name: 'Police Clearance Consent & Submission', desc: 'Mandatory background verification for finance and IT hires.', required: 'Signed Consent Form, National ID Copy, Application Form', instructions: 'Submit batch to Special Branch Division every Tuesday.', owner: 'Pimploy S.', status: 'Pending', ref: 'CBC_Consent_Sample.pdf', notes: 'Awaiting Krit T. signature.' },
+      { id: 5, category: 'Foreign Employee / BOI Documents', name: 'BOI Work Permit Extension Packet', desc: 'Annual visa and work permit renewal for foreign specialists.', required: 'Passport copy, TM.6, Company Affidavit, Org Chart', instructions: 'Upload scanned PDFs to Single Window portal 30 days prior.', owner: 'Kanya R.', status: 'Pending', ref: 'BOI_Checklist_2026.pdf', notes: 'Coordinate with Legal.' },
+      { id: 6, category: 'Internal HR Administration', name: 'Monthly Trainee Attendance Summary', desc: 'Consolidated timesheet for HR trainee stipend processing.', required: 'Signed Timesheet, Leave Slips', instructions: 'Submit to Payroll by the 25th of each month.', owner: 'Pimploy S.', status: 'Completed', ref: 'Timesheet_Template.xlsx', notes: 'November completed.' }
+    ];
+
+    let references = [
+      { id: 1, name: 'Criminal Background Check Consent & Guide', purpose: 'Standardizes consent collection and Royal Thai Police submission.', file: 'CBC_Consent_Sample_v2.pdf', guidelines: 'Ensure candidate signs both Thai and English consent lines with blue ink.', notes: 'Never email unencrypted ID copies externally.', updated: '09 Dec 2026' },
+      { id: 2, name: 'Kantana Holdings Offer & Contract Template', purpose: 'Official employment offer and 119-day probation contract.', file: 'Kantana_Contract_2026.docx', guidelines: 'Replace highlighted brackets with approved salary and start date.', notes: 'Requires HR Manager countersignature.', updated: '04 Dec 2026' },
+      { id: 3, name: 'BOI Single Window Document Checklist', purpose: 'Guides trainees preparing foreign employee visa & work permit files.', file: 'BOI_Checklist_2026.pdf', guidelines: 'Verify passport validity is at least 6 months before submission.', notes: 'Keep physical certified copies in Cabinet B2.', updated: '01 Dec 2026' },
+      { id: 4, name: 'Interview Invitation & Evaluation Scorecard', purpose: 'Email template and structured rubric for hiring managers.', file: 'HR-REC-02_Scorecard.pdf', guidelines: 'Send calendar invite at least 48 hours before scheduled slot.', notes: 'Attach Kantana HQ map for onsite candidates.', updated: '28 Nov 2026' }
+    ];
+
+    let workflows = {
+      criminal: [
+        { title: 'Prepare the required documents', desc: 'Collect signed consent form, national ID copy, and employment verification letter.', done: true },
+        { title: 'Verify document completeness', desc: 'Cross-check signatures, ID expiration date, and applicant full name spelling.', done: true },
+        { title: 'Obtain signatures from authorized persons', desc: 'Route packet to HR Manager for company stamp and authorized signature.', done: true },
+        { title: 'Submit documents to the relevant department or authority', desc: 'Lodge application at Special Branch Police Clearance Center or online portal.', done: false },
+        { title: 'Coordinate document delivery', desc: 'Arrange messenger or registered mail tracking receipt for physical packet.', done: false },
+        { title: 'Follow up on the submission status', desc: 'Check processing status after 7 business days using the reference slip.', done: false },
+        { title: 'Record the completion of the process', desc: 'Scan final clearance certificate to secure HR folder and update applicant status.', done: false }
+      ],
+      onboarding: [
+        { title: 'Confirm signed employment contract', desc: 'Verify both employee and HR Manager copies are signed and archived.', done: true },
+        { title: 'Request IT account & email setup', desc: 'Submit IT ticket 5 days before start date for Kantana email and laptop.', done: true },
+        { title: 'Prepare employee ID badge & welcome kit', desc: 'Coordinate with Office Admin for access card and handbook orientation.', done: false },
+        { title: 'Conduct Day-1 HR orientation', desc: 'Walk through Company Handbook, leave system, and payroll schedule.', done: false }
+      ]
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function switchTab(tab) {
+      ['checklist', 'references', 'workflow'].forEach(t => {
+        const panel = document.getElementById('panel-' + t);
+        const btn = document.getElementById('tab-btn-' + t);
+        if (t === tab) {
+          panel.classList.remove('hidden');
+          panel.classList.add('flex');
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'px-4 py-2 rounded font-label text-label-lg bg-light-primary text-light-on-primary transition-colors';
+        } else {
+          panel.classList.add('hidden');
+          panel.classList.remove('flex');
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'px-4 py-2 rounded font-label text-label-lg bg-light-surface-container-low text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+        }
+      });
+    }
+
+    function renderCategories() {
+      const container = document.getElementById('category-pills');
+      const cats = ['ALL', ...categories];
+      container.innerHTML = cats.map(c => {
+        const active = c === activeCategory;
+        const label = c === 'ALL' ? 'All Categories' : c;
+        return `<button type="button" onclick="selectCategory('${c.replace(/'/g, "\\'")}')" class="px-3 py-1.5 rounded-full font-label text-label-md transition-colors ${active ? 'bg-light-primary text-light-on-primary' : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:text-light-on-surface'}">${label}</button>`;
+      }).join('');
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      renderCategories();
+      renderChecklist();
+    }
+
+    function addCategoryPrompt() {
+      const name = prompt('Enter new document category name:');
+      if (name && name.trim()) {
+        categories.push(name.trim());
+        activeCategory = name.trim();
+        renderCategories();
+        renderChecklist();
+        showToast('Category added.');
+      }
+    }
+
+    function renderChecklist() {
+      const total = checklistItems.length;
+      const done = checklistItems.filter(i => i.status === 'Completed').length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      document.getElementById('progress-label').textContent = `${done} / ${total} Completed (${pct}%)`;
+      document.getElementById('progress-bar').style.width = `${pct}%`;
+
+      const filter = document.getElementById('checklist-status-filter').value;
+      const items = checklistItems.filter(i => {
+        const matchCat = activeCategory === 'ALL' || i.category === activeCategory;
+        const matchStat = filter === 'ALL' || (filter === 'COMPLETED' ? i.status === 'Completed' : i.status !== 'Completed');
+        return matchCat && matchStat;
+      });
+
+      const container = document.getElementById('checklist-items');
+      container.innerHTML = items.map(i => {
+        const isDone = i.status === 'Completed';
+        return `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleChecklistStatus(${i.id})" aria-label="Mark ${i.name} complete" class="mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary" />
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="font-title text-title-md text-light-on-surface ${isDone ? 'line-through opacity-70' : ''}">${i.name}</h3>
+                    <span class="px-2.5 py-0.5 rounded-full font-label text-label-sm ${isDone ? 'bg-status-success-bg text-status-success' : 'bg-status-warning-bg text-status-warning'}">${i.status}</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">${i.category} · Responsible: <strong class="text-light-on-surface">${i.owner}</strong></p>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button" onclick="openChecklistModal(${i.id})" class="px-3 py-1.5 rounded border border-light-outline-variant font-label text-label-md text-light-primary hover:bg-light-surface-container-low">Edit</button>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">${i.desc}</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-3 border-t border-light-outline-variant text-body-sm">
+              <div><span class="font-label text-label-md text-light-on-surface block">Required Documents</span><span class="text-light-on-surface-variant">${i.required}</span></div>
+              <div><span class="font-label text-label-md text-light-on-surface block">Preparation Instructions</span><span class="text-light-on-surface-variant">${i.instructions}</span></div>
+              <div><span class="font-label text-label-md text-light-on-surface block">Reference &amp; Notes</span><span class="font-mono text-mono-sm text-light-primary">${i.ref || '—'}</span> <span class="text-light-on-surface-variant block">${i.notes || ''}</span></div>
+            </div>
+          </article>
+        `;
+      }).join('') || '<p class="text-center py-8 text-light-on-surface-variant">No checklist items match this filter.</p>';
+    }
+
+    function toggleChecklistStatus(id) {
+      const item = checklistItems.find(i => i.id === id);
+      if (item) {
+        item.status = item.status === 'Completed' ? 'Pending' : 'Completed';
+        renderChecklist();
+        showToast(`Marked "${item.name}" as ${item.status}.`);
+      }
+    }
+
+    function openChecklistModal(id) {
+      const catSel = document.getElementById('cl-category');
+      catSel.innerHTML = categories.map(c => `<option value="${c}">${c}</option>`).join('');
+      if (id) {
+        const i = checklistItems.find(x => x.id === id);
+        document.getElementById('cl-modal-title').textContent = 'Edit Checklist Item';
+        document.getElementById('cl-id').value = i.id;
+        document.getElementById('cl-name').value = i.name;
+        document.getElementById('cl-category').value = i.category;
+        document.getElementById('cl-owner').value = i.owner;
+        document.getElementById('cl-desc').value = i.desc;
+        document.getElementById('cl-required').value = i.required;
+        document.getElementById('cl-instructions').value = i.instructions;
+        document.getElementById('cl-ref').value = i.ref;
+        document.getElementById('cl-notes').value = i.notes;
+      } else {
+        document.getElementById('cl-modal-title').textContent = 'Add Checklist Item';
+        document.getElementById('cl-id').value = '';
+        document.getElementById('cl-name').value = '';
+        document.getElementById('cl-owner').value = 'Pimploy S.';
+        document.getElementById('cl-desc').value = '';
+        document.getElementById('cl-required').value = '';
+        document.getElementById('cl-instructions').value = '';
+        document.getElementById('cl-ref').value = '';
+        document.getElementById('cl-notes').value = '';
+      }
+      document.getElementById('checklist-modal').showModal();
+    }
+
+    function saveChecklistItem(e) {
+      e.preventDefault();
+      const idVal = document.getElementById('cl-id').value;
+      const data = {
+        name: document.getElementById('cl-name').value.trim(),
+        category: document.getElementById('cl-category').value,
+        owner: document.getElementById('cl-owner').value.trim(),
+        desc: document.getElementById('cl-desc').value.trim(),
+        required: document.getElementById('cl-required').value.trim(),
+        instructions: document.getElementById('cl-instructions').value.trim(),
+        ref: document.getElementById('cl-ref').value.trim(),
+        notes: document.getElementById('cl-notes').value.trim()
+      };
+      if (idVal) {
+        const idx = checklistItems.findIndex(x => x.id === Number(idVal));
+        if (idx > -1) checklistItems[idx] = { ...checklistItems[idx], ...data };
+        showToast('Checklist item updated.');
+      } else {
+        const nextId = checklistItems.length ? Math.max(...checklistItems.map(x => x.id)) + 1 : 1;
+        checklistItems.unshift({ id: nextId, status: 'Pending', ...data });
+        showToast('Checklist item added.');
+      }
+      document.getElementById('checklist-modal').close();
+      renderChecklist();
+    }
+
+    function renderReferences() {
+      const grid = document.getElementById('references-grid');
+      grid.innerHTML = references.map(r => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-title text-title-md text-light-on-surface">${r.name}</h3>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant shrink-0">${r.updated}</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">${r.purpose}</p>
+            <div class="p-3 rounded bg-light-surface-container-low border border-light-outline-variant mt-1 flex flex-col gap-1 text-body-sm">
+              <p><strong class="text-light-on-surface">Template:</strong> <span class="font-mono text-light-primary">${r.file}</span></p>
+              <p><strong class="text-light-on-surface">Guidelines:</strong> ${r.guidelines}</p>
+              <p><strong class="text-light-on-surface">Notes:</strong> ${r.notes || '—'}</p>
+            </div>
+          </div>
+          <footer class="flex items-center gap-3 pt-3 border-t border-light-outline-variant">
+            <button type="button" onclick="previewReference(${r.id})" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">visibility</span>
+              <span>Preview</span>
+            </button>
+            <button type="button" onclick="showToast('Authorized sample ${r.file} ready.')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">download</span>
+              <span>Download Sample</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function previewReference(id) {
+      const r = references.find(x => x.id === id);
+      if (!r) return;
+      document.getElementById('preview-title').textContent = r.name;
+      document.getElementById('preview-meta').textContent = `${r.file} · Last Updated ${r.updated}`;
+      document.getElementById('preview-body').innerHTML = `
+        <p class="font-body text-body-md text-light-on-surface"><strong>Purpose:</strong> ${r.purpose}</p>
+        <p class="font-body text-body-md text-light-on-surface-variant"><strong>Preparation Guidelines:</strong> ${r.guidelines}</p>
+        <div class="p-4 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface">
+          [KANTANA HOLDINGS — AUTHORIZED HR REFERENCE PREVIEW]<br/>
+          Document ID: ${r.file}<br/>
+          Confidentiality: Internal HR Use Only<br/>
+          Notes: ${r.notes || 'Standard template'}
+        </div>
+      `;
+      document.getElementById('preview-modal').showModal();
+    }
+
+    function openUploadRefModal() {
+      document.getElementById('ref-modal').showModal();
+    }
+
+    function saveReference(e) {
+      e.preventDefault();
+      const nextId = references.length ? Math.max(...references.map(x => x.id)) + 1 : 1;
+      references.unshift({
+        id: nextId,
+        name: document.getElementById('ref-name').value.trim(),
+        purpose: document.getElementById('ref-purpose').value.trim(),
+        file: document.getElementById('ref-file').value.trim(),
+        guidelines: document.getElementById('ref-guide').value.trim(),
+        notes: document.getElementById('ref-notes').value.trim(),
+        updated: '11 Dec 2026'
+      });
+      document.getElementById('ref-modal').close();
+      renderReferences();
+      showToast('Reference document attached.');
+    }
+
+    function renderWorkflow() {
+      const key = document.getElementById('workflow-select').value;
+      const steps = workflows[key] || [];
+      const container = document.getElementById('workflow-steps');
+      container.innerHTML = steps.map((s, idx) => `
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex items-start justify-between gap-4">
+          <div class="flex items-start gap-4">
+            <div class="w-8 h-8 rounded-full flex items-center justify-center font-mono text-mono-md shrink-0 ${s.done ? 'bg-status-success-bg text-status-success' : 'bg-light-primary text-light-on-primary'}">${idx + 1}</div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-title text-title-md text-light-on-surface">${s.title}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">${s.desc}</p>
+            </div>
+          </div>
+          <button type="button" onclick="toggleWorkflowStep('${key}', ${idx})" class="px-3 py-1.5 rounded-full font-label text-label-sm shrink-0 ${s.done ? 'bg-status-success-bg text-status-success' : 'bg-light-surface-container text-light-on-surface-variant hover:text-light-on-surface'}">
+            ${s.done ? 'Completed' : 'Mark Done'}
+          </button>
+        </article>
+      `).join('');
+    }
+
+    function toggleWorkflowStep(key, idx) {
+      workflows[key][idx].done = !workflows[key][idx].done;
+      renderWorkflow();
+    }
+
+    function openWorkflowStepModal() {
+      document.getElementById('wf-modal').showModal();
+    }
+
+    function saveWorkflowStep(e) {
+      e.preventDefault();
+      const key = document.getElementById('workflow-select').value;
+      workflows[key].push({
+        title: document.getElementById('wf-step-title').value.trim(),
+        desc: document.getElementById('wf-step-desc').value.trim(),
+        done: false
+      });
+      document.getElementById('wf-modal').close();
+      renderWorkflow();
+      showToast('Workflow step added.');
+    }
+
+    const I18N = {
+      en: {
+        nav_dashboard: 'Dashboard',
+        nav_handbook: 'Company Handbook',
+        nav_recruitment: 'Recruitment Status',
+        nav_documents: 'Document Checklist & Workflow',
+        nav_handover: 'To-Do Lists & Handover',
+        user_role: 'HR Trainee · Authorized'
+      },
+      th: {
+        nav_dashboard: 'แดชบอร์ด',
+        nav_handbook: 'คู่มือบริษัทและระเบียบ',
+        nav_recruitment: 'สถานะผู้สมัครงาน',
+        nav_documents: 'เช็กลิสต์เอกสาร & Workflow',
+        nav_handover: 'รายการงานค้าง & ส่งมอบงาน',
+        user_role: 'นักศึกษาฝึกงาน HR · ได้รับอนุญาต'
+      }
+    };
+
+    function getLang() {
+      try { return localStorage.getItem('kantana_hr_lang') || 'th'; } catch (e) { return 'th'; }
+    }
+
+    function setLang(lang) {
+      try { localStorage.setItem('kantana_hr_lang', lang); } catch (e) {}
+      document.documentElement.lang = lang;
+      const dict = I18N[lang] || I18N.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const btnEn = document.getElementById('lang-btn-en');
+      const btnTh = document.getElementById('lang-btn-th');
+      if (btnEn && btnTh) {
+        btnEn.className = lang === 'en' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+        btnTh.className = lang === 'th' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+      }
+      const h1 = document.querySelector('main h1');
+      if (h1) h1.textContent = lang === 'th' ? 'ระบบเช็กลิสต์เอกสารและ Workflow' : 'Document Checklist & Workflow';
+      const t1 = document.getElementById('tab-btn-checklist');
+      const t2 = document.getElementById('tab-btn-references');
+      const t3 = document.getElementById('tab-btn-workflow');
+      if (t1) t1.textContent = lang === 'th' ? 'เช็กลิสต์เอกสาร' : 'Document Checklist';
+      if (t2) t2.textContent = lang === 'th' ? 'ตัวอย่างเอกสารอ้างอิง' : 'Document Examples & References';
+      if (t3) t3.textContent = lang === 'th' ? 'ขั้นตอนการทำงาน (Workflow)' : 'Workflow System';
+    }
+
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('hidden');
+      sidebar.classList.toggle('flex');
+      sidebar.classList.toggle('fixed');
+      sidebar.classList.toggle('inset-y-0');
+      sidebar.classList.toggle('left-0');
+      sidebar.classList.toggle('w-[260px]');
+      sidebar.classList.toggle('shadow-xl');
+    }
+
+    renderCategories();
+    renderChecklist();
+    renderReferences();
+    renderWorkflow();
+    setLang(getLang());
+  </script>
+
+
+</body></html>

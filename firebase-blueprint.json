@@ -1,0 +1,194 @@
+{
+  "entities": {
+    "ApplicantShare": {
+      "title": "ApplicantShare",
+      "description": "Public-safe, real-time candidate application status projection keyed by an unguessable share token. Contains no phone numbers or email addresses (PDPA compliant).",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the HR user who owns this share link.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "applicantId": {
+          "type": "integer",
+          "description": "Internal numeric ID of the applicant in the HR workspace."
+        },
+        "fullName": {
+          "type": "string",
+          "description": "Applicant display full name (EN or primary).",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "fullNameTh": {
+          "type": "string",
+          "description": "Applicant display full name (Thai).",
+          "maxLength": 200
+        },
+        "nickname": {
+          "type": "string",
+          "description": "Applicant nickname (EN or primary).",
+          "maxLength": 80
+        },
+        "nicknameTh": {
+          "type": "string",
+          "description": "Applicant nickname (Thai).",
+          "maxLength": 80
+        },
+        "position": {
+          "type": "string",
+          "description": "Target position (EN or primary).",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "positionTh": {
+          "type": "string",
+          "description": "Target position (Thai).",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "description": "Current recruitment pipeline stage.",
+          "enum": [
+            "Application Received",
+            "Under Review",
+            "Shortlisted",
+            "Interview Scheduled",
+            "Awaiting Job Confirmation",
+            "Confirmed Employment",
+            "Not Selected",
+            "Withdrawn"
+          ]
+        },
+        "notes": {
+          "type": "string",
+          "description": "Candidate-safe schedule or HR update note (EN or primary).",
+          "maxLength": 1000
+        },
+        "notesTh": {
+          "type": "string",
+          "description": "Candidate-safe schedule or HR update note (Thai).",
+          "maxLength": 1000
+        },
+        "appliedDate": {
+          "type": "string",
+          "description": "Date applied in ISO YYYY-MM-DD format.",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "lastUpdated": {
+          "type": "string",
+          "description": "Date last updated in ISO YYYY-MM-DD format.",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether the live share link is currently active and publicly viewable."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the share link was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the share link was last synced."
+        }
+      },
+      "required": [
+        "ownerUid",
+        "applicantId",
+        "fullName",
+        "fullNameTh",
+        "nickname",
+        "nicknameTh",
+        "position",
+        "positionTh",
+        "status",
+        "notes",
+        "notesTh",
+        "appliedDate",
+        "lastUpdated",
+        "active",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SupervisorShare": {
+      "title": "SupervisorShare",
+      "description": "Public-safe, real-time supervisor tracking portal projection containing scoped candidate statuses (no PII phone/email) and internship seat vacancy dates.",
+      "type": "object",
+      "properties": {
+        "ownerUid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the HR user who owns this share link.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "scopeLabel": {
+          "type": "string",
+          "description": "Human-readable scope label shown in the supervisor view.",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "positionFilter": {
+          "type": "string",
+          "description": "Position filter key ('ALL' or exact position label).",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "applicants": {
+          "type": "array",
+          "description": "Bounded list (<= 100) of sanitized candidate summaries without phone/email."
+        },
+        "positions": {
+          "type": "array",
+          "description": "Bounded list (<= 100) of internship positions and training period vacancy dates."
+        },
+        "active": {
+          "type": "boolean",
+          "description": "Whether the live share link is currently active and publicly viewable."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the share link was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the share link was last synced."
+        }
+      },
+      "required": [
+        "ownerUid",
+        "scopeLabel",
+        "positionFilter",
+        "applicants",
+        "positions",
+        "active",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/applicant_shares/{token}": {
+      "schema": {
+        "$ref": "#/entities/ApplicantShare"
+      },
+      "description": "Real-time read-only public status link document for a single candidate, keyed by an unguessable token."
+    },
+    "/supervisor_shares/{token}": {
+      "schema": {
+        "$ref": "#/entities/SupervisorShare"
+      },
+      "description": "Real-time read-only supervisor status & internship vacancy link document, keyed by an unguessable token."
+    }
+  }
+}

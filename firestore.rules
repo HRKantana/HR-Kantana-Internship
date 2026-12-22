@@ -1,0 +1,243 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Reusable Security Primitives ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidShareToken(token) {
+      return token is string && token.size() >= 16 && token.size() <= 64 && token.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isIsoDate(val) {
+      return val is string && val.size() == 10 && val.matches('^\\d{4}-\\d{2}-\\d{2}$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && request.auth.token.email == 'hr@kantanadigital.com';
+    }
+
+    function isValidApplicantStatus(status) {
+      return status is string && status in [
+        'Application Received',
+        'Under Review',
+        'Shortlisted',
+        'Interview Scheduled',
+        'Awaiting Job Confirmation',
+        'Confirmed Employment',
+        'Not Selected',
+        'Withdrawn'
+      ];
+    }
+
+    // --- Validation Blueprints (Strict Keys, Types & Bounds) ---
+    function isValidApplicantShare(data) {
+      return data.keys().hasAll([
+          'ownerUid',
+          'applicantId',
+          'fullName',
+          'fullNameTh',
+          'nickname',
+          'nicknameTh',
+          'position',
+          'positionTh',
+          'status',
+          'notes',
+          'notesTh',
+          'appliedDate',
+          'lastUpdated',
+          'active',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid',
+          'applicantId',
+          'fullName',
+          'fullNameTh',
+          'nickname',
+          'nicknameTh',
+          'position',
+          'positionTh',
+          'status',
+          'notes',
+          'notesTh',
+          'appliedDate',
+          'lastUpdated',
+          'active',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.ownerUid)
+        && data.applicantId is int
+        && data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 200
+        && data.fullNameTh is string && data.fullNameTh.size() <= 200
+        && data.nickname is string && data.nickname.size() <= 80
+        && data.nicknameTh is string && data.nicknameTh.size() <= 80
+        && data.position is string && data.position.size() >= 1 && data.position.size() <= 200
+        && data.positionTh is string && data.positionTh.size() <= 200
+        && isValidApplicantStatus(data.status)
+        && data.notes is string && data.notes.size() <= 1000
+        && data.notesTh is string && data.notesTh.size() <= 1000
+        && isIsoDate(data.appliedDate)
+        && isIsoDate(data.lastUpdated)
+        && data.active is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSupervisorShare(data) {
+      return data.keys().hasAll([
+          'ownerUid',
+          'scopeLabel',
+          'positionFilter',
+          'applicants',
+          'positions',
+          'active',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerUid',
+          'scopeLabel',
+          'positionFilter',
+          'applicants',
+          'positions',
+          'active',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.ownerUid)
+        && data.scopeLabel is string && data.scopeLabel.size() >= 1 && data.scopeLabel.size() <= 200
+        && data.positionFilter is string && data.positionFilter.size() >= 1 && data.positionFilter.size() <= 200
+        && data.applicants is list
+        && data.applicants.size() <= 100
+        && (data.applicants.size() == 0 || data.applicants[0] is map)
+        && data.positions is list
+        && data.positions.size() <= 100
+        && (data.positions.size() == 0 || data.positions[0] is map)
+        && data.active is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // --- Collection: /applicant_shares/{token} ---
+    // Public viewers can read ONLY a specific active token (no listing, no phone/email PII stored).
+    // Verified HR owners (or admin) can list/create/update/delete their own shares.
+    match /applicant_shares/{token} {
+      allow get: if isValidShareToken(token) && (
+        resource == null
+        || resource.data.active == true
+        || (isVerifiedUser() && (resource.data.ownerUid == request.auth.uid || isAdmin()))
+      );
+
+      allow list: if isVerifiedUser() && (
+        resource.data.ownerUid == request.auth.uid || isAdmin()
+      );
+
+      allow create: if isVerifiedUser()
+        && isValidShareToken(token)
+        && isValidApplicantShare(incoming())
+        && incoming().ownerUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidShareToken(token)
+        && isValidApplicantShare(incoming())
+        && (existing().ownerUid == request.auth.uid || isAdmin())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().applicantId == existing().applicantId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin()
+          || incoming().diff(existing()).affectedKeys().hasOnly([
+            'fullName',
+            'fullNameTh',
+            'nickname',
+            'nicknameTh',
+            'position',
+            'positionTh',
+            'status',
+            'notes',
+            'notesTh',
+            'appliedDate',
+            'lastUpdated',
+            'active',
+            'updatedAt'
+          ])
+        );
+
+      allow delete: if isVerifiedUser()
+        && isValidShareToken(token)
+        && (existing().ownerUid == request.auth.uid || isAdmin());
+    }
+
+    // --- Collection: /supervisor_shares/{token} ---
+    match /supervisor_shares/{token} {
+      allow get: if isValidShareToken(token) && (
+        resource == null
+        || resource.data.active == true
+        || (isVerifiedUser() && (resource.data.ownerUid == request.auth.uid || isAdmin()))
+      );
+
+      allow list: if isVerifiedUser() && (
+        resource.data.ownerUid == request.auth.uid || isAdmin()
+      );
+
+      allow create: if isVerifiedUser()
+        && isValidShareToken(token)
+        && isValidSupervisorShare(incoming())
+        && incoming().ownerUid == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidShareToken(token)
+        && isValidSupervisorShare(incoming())
+        && (existing().ownerUid == request.auth.uid || isAdmin())
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          isAdmin()
+          || incoming().diff(existing()).affectedKeys().hasOnly([
+            'scopeLabel',
+            'positionFilter',
+            'applicants',
+            'positions',
+            'active',
+            'updatedAt'
+          ])
+        );
+
+      allow delete: if isVerifiedUser()
+        && isValidShareToken(token)
+        && (existing().ownerUid == request.auth.uid || isAdmin());
+    }
+  }
+}

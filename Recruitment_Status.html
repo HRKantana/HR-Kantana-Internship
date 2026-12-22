@@ -1,0 +1,643 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruitment Application Status — HR KANTANA Trainee</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="afca8a87866a70c5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'prism-yellow': '#FCE300',
+        'prism-cyan': '#00AEEF',
+        'prism-magenta': '#EC008C',
+        'status-success': '#14532D',
+        'status-success-bg': '#DCFCE7',
+        'status-info': '#00468B',
+        'status-info-bg': '#E0EEFF',
+        'status-warning': '#78350F',
+        'status-warning-bg': '#FEF3C7',
+        'status-purple': '#581C87',
+        'status-purple-bg': '#F3E8FF',
+        'status-teal': '#134E4A',
+        'status-teal-bg': '#CCFBF1',
+        'status-danger': '#7F1D1D',
+        'status-danger-bg': '#FEE2E2',
+        'status-neutral': '#374151',
+        'status-neutral-bg': '#F3F4F6',
+        'light-primary': '#00468B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00356B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4F607A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE7F7',
+        'light-on-secondary-container': '#0E223D',
+        'light-tertiary': '#9E005D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFE6F2',
+        'light-on-tertiary-container': '#4D002B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#161B22',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D5DBE3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF3F8',
+        'light-surface-container': '#E8EDF4',
+        'light-surface-container-high': '#E0E6EF',
+        'light-surface-container-highest': '#D8DFE9',
+        'light-on-surface': '#161B22',
+        'light-surface-variant': '#DCE3EE',
+        'light-on-surface-variant': '#424B57',
+        'light-outline': '#717A87',
+        'light-outline-variant': '#C3CBD6',
+        'light-inverse-surface': '#232933',
+        'light-inverse-on-surface': '#F1F4F8',
+        'light-inverse-primary': '#9CC5FF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-4 py-3 bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-8 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">HR KANTANA Trainee</span>
+      </div>
+      <button type="button" onclick="toggleMobileSidebar()" aria-label="Toggle navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Persistent Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex lg:flex-col lg:w-[260px] lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between z-40">
+      <div class="flex flex-col gap-6 p-5">
+        <div class="flex flex-col gap-3 px-1">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDHPO7x6r8q_6AFE0gBGA47Qtwe_qYqgY0bSA6rOCuVihZq2AwXeh5gpBkdyB1MRN3EYviYukUFT9hHVOiNZ3CmCCWBF0jGV3FV-IqmEksguqS8x4Zi3z1Jyx2u2n8-_akBcAi4OsZeyOy9Bd4ViWp9wwDmAmZ_Bun0wAPF8PfyoWQzWNm-y6r_r-fJyZd_H6-ltOH4FyvdqSLT8pdXaLCiyHRk0Z7R1WJE0j4oI8EtWgEyLvPABSzGXG0" alt="Kantana Holdings Co.,Ltd." class="h-11 w-auto object-contain rounded-sm bg-light-surface-container-lowest shrink-0" data-stitch-original-src="a005aa8a20d01f6f===../../uploads/kantana-kho-e7cc92.jpg">
+            <div class="min-w-0">
+              <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">HR KANTANA Trainee</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kantana Holdings HR</p>
+            </div>
+          </div>
+          <div class="h-0.5 w-full rounded-full bg-gradient-to-r from-prism-yellow via-prism-cyan to-prism-magenta" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-1.5">
+          <a href="../dashboard/Dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-i18n="nav_dashboard" data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="../company-handbook/CompanyHandbook.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+            <span data-i18n="nav_handbook" data-design-text-token="label-lg" class="font-label text-label-lg">Company Handbook</span>
+          </a>
+          <a href="../recruitment-status/RecruitmentStatus.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person_search</span>
+            <span data-i18n="nav_recruitment" data-design-text-token="label-lg" class="font-label text-label-lg">Recruitment Status</span>
+          </a>
+          <a href="../document-checklist/DocumentChecklist.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-i18n="nav_documents" data-design-text-token="label-lg" class="font-label text-label-lg">Document Checklist &amp; Workflow</span>
+          </a>
+          <a href="../todo-handover/TodoHandover.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+            <span data-i18n="nav_handover" data-design-text-token="label-lg" class="font-label text-label-lg">To-Do Lists &amp; Handover</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-outline-variant flex flex-col gap-3">
+        <div role="group" aria-label="Language switcher" class="grid grid-cols-2 gap-1 p-1 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <button type="button" id="lang-btn-en" onclick="setLang(&#39;en&#39;)" class="py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">EN</button>
+          <button type="button" id="lang-btn-th" onclick="setLang(&#39;th&#39;)" class="py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors">ไทย</button>
+        </div>
+        <div class="flex items-center gap-3 p-3 rounded bg-light-surface-container-low">
+          <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-title text-title-sm shrink-0">PS</div>
+          <div class="min-w-0">
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Pimploy S.</p>
+            <p data-i18n="user_role" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">HR Trainee · Authorized</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-lg lg:p-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-light-outline-variant">
+          <div class="flex flex-col gap-2">
+            <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary uppercase tracking-wider">Module 2 · Talent Pipeline</p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface">Recruitment Application Status</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Track candidate progress, update interview stages, and coordinate follow-ups.</p>
+          </div>
+          <div class="shrink-0">
+            <!-- COMPONENT: button-with-icon -->
+            <button type="button" onclick="openApplicantModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Add Applicant</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- Privacy Notice -->
+        <div role="note" class="flex items-center justify-between gap-3 px-4 py-3 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <div class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-light-primary text-[18px] shrink-0" aria-hidden="true">shield_lock</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Confidential HR Access Only — Applicant contact details are restricted to authorized HR personnel. Fictional sample data is shown.</p>
+          </div>
+        </div>
+
+        <!-- Search, Filter & Sort Toolbar -->
+        <section aria-label="Filter and search applicants" class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4">
+          <div class="md:col-span-5 relative">
+            <label for="search-input" class="sr-only">Search applicants by name or position</label>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[18px] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="search-input" type="text" oninput="renderTable()" placeholder="Search by name, nickname, or position..." class="w-full pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <div class="md:col-span-4">
+            <label for="status-filter" class="sr-only">Filter by recruitment status</label>
+            <select id="status-filter" onchange="renderTable()" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="ALL">All Application Statuses</option>
+              <option value="Application Received">Application Received</option>
+              <option value="Under Review">Under Review</option>
+              <option value="Shortlisted">Shortlisted</option>
+              <option value="Interview Scheduled">Interview Scheduled</option>
+              <option value="Awaiting Job Confirmation">Awaiting Job Confirmation</option>
+              <option value="Confirmed Employment">Confirmed Employment</option>
+              <option value="Not Selected">Not Selected</option>
+              <option value="Withdrawn">Withdrawn</option>
+            </select>
+          </div>
+          <div class="md:col-span-3">
+            <label for="sort-select" class="sr-only">Sort records</label>
+            <select id="sort-select" onchange="renderTable()" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="updated-desc">Sort: Last Updated (Newest)</option>
+              <option value="updated-asc">Sort: Last Updated (Oldest)</option>
+              <option value="applied-desc">Sort: Application Date (Newest)</option>
+              <option value="applied-asc">Sort: Application Date (Oldest)</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Recruitment Table -->
+        <section aria-label="Applicants table" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <!-- COMPONENT: table-interactive -->
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[1060px]">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant w-12"><span data-design-text-token="label-md" class="font-label text-label-md">No.</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Applicant&#39;s Full Name</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Nickname</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Position Applied For</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Application Status</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Phone Number</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Email Address</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Additional Notes</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Last Updated</span></th>
+                  <th scope="col" class="px-4 py-3 text-right text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-label text-label-md">Actions</span></th>
+                </tr>
+              </thead>
+              <tbody id="applicants-tbody" class="divide-y divide-light-outline-variant">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+          <div id="empty-state" class="hidden py-12 px-6 text-center">
+            <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">No matching applicants found</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-1">Try adjusting your search keywords or status filter.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Add / Edit Applicant Modal -->
+  <dialog id="applicant-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-title" class="w-full max-w-xl rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <form id="applicant-form" onsubmit="saveApplicant(event)">
+      <header class="flex items-start justify-between gap-4 px-6 py-5 border-b border-light-outline-variant">
+        <div>
+          <h2 id="modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Add Applicant</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Last updated date is recorded automatically on save.</p>
+        </div>
+        <button type="button" onclick="closeApplicantModal()" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="px-6 py-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="hidden" id="field-id">
+        <div class="sm:col-span-2">
+          <label for="field-fullname" class="block font-label text-label-md text-light-on-surface mb-1">Applicant&#39;s Full Name *</label>
+          <input id="field-fullname" type="text" required placeholder="e.g. Nattawat Chaiyaporn" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div>
+          <label for="field-nickname" class="block font-label text-label-md text-light-on-surface mb-1">Nickname *</label>
+          <input id="field-nickname" type="text" required placeholder="e.g. Alex" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div>
+          <label for="field-position" class="block font-label text-label-md text-light-on-surface mb-1">Position Applied For *</label>
+          <input id="field-position" type="text" required placeholder="e.g. Finance Analyst" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div>
+          <label for="field-status" class="block font-label text-label-md text-light-on-surface mb-1">Application Status *</label>
+          <select id="field-status" required class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="Application Received">Application Received</option>
+            <option value="Under Review">Under Review</option>
+            <option value="Shortlisted">Shortlisted</option>
+            <option value="Interview Scheduled">Interview Scheduled</option>
+            <option value="Awaiting Job Confirmation">Awaiting Job Confirmation</option>
+            <option value="Confirmed Employment">Confirmed Employment</option>
+            <option value="Not Selected">Not Selected</option>
+            <option value="Withdrawn">Withdrawn</option>
+          </select>
+        </div>
+        <div>
+          <label for="field-phone" class="block font-label text-label-md text-light-on-surface mb-1">Phone Number *</label>
+          <input id="field-phone" type="text" required placeholder="e.g. 081-234-5678" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="field-email" class="block font-label text-label-md text-light-on-surface mb-1">Email Address *</label>
+          <input id="field-email" type="email" required placeholder="e.g. nattawat.c@example.org" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div class="sm:col-span-2">
+          <label for="field-notes" class="block font-label text-label-md text-light-on-surface mb-1">Additional Notes</label>
+          <textarea id="field-notes" rows="2" placeholder="Coordination notes, interview availability, or follow-up reminders..." class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+        <button type="button" onclick="closeApplicantModal()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label hover:bg-light-surface-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Cancel</span>
+        </button>
+        <button type="submit" class="px-4 py-2 rounded bg-light-primary text-light-on-primary font-label hover:bg-light-primary-container">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Save Applicant</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Delete Confirmation Alert Dialog -->
+  <dialog id="delete-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="delete-title" class="w-full max-w-md rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-0 shadow-lg backdrop:bg-light-on-surface/40">
+    <header class="px-6 pt-6 pb-2">
+      <h2 id="delete-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Delete applicant record?</h2>
+    </header>
+    <div class="px-6 pb-5">
+      <p id="delete-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Are you sure you want to remove this applicant from the recruitment tracker?</p>
+    </div>
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 bg-light-surface-container-low border-t border-light-outline-variant">
+      <button type="button" onclick="document.getElementById(&#39;delete-modal&#39;).close()" class="px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Cancel</span>
+      </button>
+      <button type="button" onclick="confirmDelete()" class="px-4 py-2 rounded bg-light-error text-light-on-error font-label">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Delete Record</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 px-4 py-3 rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-lg shadow-lg"></div>
+
+  <script>
+    const STORAGE_KEY = 'kantana_hr_applicants_v1';
+    const defaultApplicants = [
+      { id: 1, fullName: 'Nattawat Chaiyaporn', nickname: 'Alex', position: 'Finance Analyst', status: 'Awaiting Job Confirmation', phone: '081-442-9104', email: 'nattawat.c@samplemail.org', notes: 'Offer sent 09 Dec; follow up on start date.', appliedDate: '2026-12-01', lastUpdated: '2026-12-11' },
+      { id: 2, fullName: 'Pimchanok Wongsuwan', nickname: 'May', position: 'Admin Executive', status: 'Interview Scheduled', phone: '089-715-3028', email: 'pimchanok.w@samplemail.org', notes: 'Panel interview 14 Dec at 14:00 (Room 4B).', appliedDate: '2026-12-03', lastUpdated: '2026-12-10' },
+      { id: 3, fullName: 'Krit Thanasombat', nickname: 'Beam', position: 'IT Support Specialist', status: 'Confirmed Employment', phone: '092-380-4419', email: 'krit.t@samplemail.org', notes: 'Starts 05 Jan 2027; background check in progress.', appliedDate: '2026-11-24', lastUpdated: '2026-12-09' },
+      { id: 4, fullName: 'Supaporn Rattanakul', nickname: 'Fern', position: 'Talent Acquisition Intern', status: 'Shortlisted', phone: '086-519-8820', email: 'supaporn.r@samplemail.org', notes: 'Strong university HR club experience.', appliedDate: '2026-12-05', lastUpdated: '2026-12-08' },
+      { id: 5, fullName: 'Thanapong Srisai', nickname: 'Ton', position: 'Junior Accountant', status: 'Under Review', phone: '095-601-7732', email: 'thanapong.s@samplemail.org', notes: 'Awaiting Finance Manager CV screening.', appliedDate: '2026-12-07', lastUpdated: '2026-12-08' },
+      { id: 6, fullName: 'Chutima Kittisak', nickname: 'Ploy', position: 'HR Coordinator', status: 'Application Received', phone: '084-902-1156', email: 'chutima.k@samplemail.org', notes: 'Submitted portfolio via career portal.', appliedDate: '2026-12-10', lastUpdated: '2026-12-10' },
+      { id: 7, fullName: 'Worawit Charoen', nickname: 'Bank', position: 'Legal Officer', status: 'Not Selected', phone: '083-211-6409', email: 'worawit.c@samplemail.org', notes: 'Polite rejection email sent 06 Dec.', appliedDate: '2026-11-20', lastUpdated: '2026-12-06' },
+      { id: 8, fullName: 'Kanyarat Boonsri', nickname: 'Mild', position: 'Admin Executive', status: 'Withdrawn', phone: '091-844-5521', email: 'kanyarat.b@samplemail.org', notes: 'Candidate accepted another offer.', appliedDate: '2026-11-28', lastUpdated: '2026-12-05' }
+    ];
+
+    let applicants = [];
+    let pendingDeleteId = null;
+
+    function loadData() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        applicants = raw ? JSON.parse(raw) : [...defaultApplicants];
+      } catch (e) {
+        applicants = [...defaultApplicants];
+      }
+    }
+
+    function persistData() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(applicants));
+      } catch (e) {}
+    }
+
+    function formatDisplayDate(iso) {
+      if (!iso) return '—';
+      const d = new Date(iso + 'T00:00:00');
+      if (isNaN(d.getTime())) return iso;
+      return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+    }
+
+    function getStatusClasses(status) {
+      const map = {
+        'Application Received': 'bg-status-neutral-bg text-status-neutral',
+        'Under Review': 'bg-status-purple-bg text-status-purple',
+        'Shortlisted': 'bg-status-teal-bg text-status-teal',
+        'Interview Scheduled': 'bg-status-info-bg text-status-info',
+        'Awaiting Job Confirmation': 'bg-status-warning-bg text-status-warning',
+        'Confirmed Employment': 'bg-status-success-bg text-status-success',
+        'Not Selected': 'bg-status-danger-bg text-status-danger',
+        'Withdrawn': 'bg-status-neutral-bg text-status-neutral'
+      };
+      return map[status] || 'bg-status-neutral-bg text-status-neutral';
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 2800);
+    }
+
+    function renderTable() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const statusFilter = document.getElementById('status-filter').value;
+      const sortVal = document.getElementById('sort-select').value;
+
+      let filtered = applicants.filter(a => {
+        const matchQ = !q || a.fullName.toLowerCase().includes(q) || a.nickname.toLowerCase().includes(q) || a.position.toLowerCase().includes(q);
+        const matchS = statusFilter === 'ALL' || a.status === statusFilter;
+        return matchQ && matchS;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortVal === 'updated-desc') return b.lastUpdated.localeCompare(a.lastUpdated);
+        if (sortVal === 'updated-asc') return a.lastUpdated.localeCompare(b.lastUpdated);
+        if (sortVal === 'applied-desc') return b.appliedDate.localeCompare(a.appliedDate);
+        return a.appliedDate.localeCompare(b.appliedDate);
+      });
+
+      const tbody = document.getElementById('applicants-tbody');
+      const empty = document.getElementById('empty-state');
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      tbody.innerHTML = filtered.map((a, idx) => `
+        <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <td class="px-4 py-3.5 tabular-nums"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">${String(idx + 1).padStart(2, '0')}</span></td>
+          <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface">${escapeHtml(a.fullName)}</span></td>
+          <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${escapeHtml(a.nickname)}</span></td>
+          <td class="px-4 py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${escapeHtml(a.position)}</span></td>
+          <td class="px-4 py-3.5">
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full font-label text-label-sm ${getStatusClasses(a.status)}">${escapeHtml(currentLang === 'th' ? (STATUS_TH[a.status] || a.status) : a.status)}</span>
+          </td>
+          <td class="px-4 py-3.5 tabular-nums"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">${escapeHtml(a.phone)}</span></td>
+          <td class="px-4 py-3.5"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(a.email)}</span></td>
+          <td class="px-4 py-3.5 max-w-[200px]"><span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${escapeHtml(a.notes || '—')}</span></td>
+          <td class="px-4 py-3.5 tabular-nums"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">${formatDisplayDate(a.lastUpdated)}</span></td>
+          <td class="px-4 py-3.5 text-right whitespace-nowrap">
+            <button type="button" onclick="openApplicantModal(${a.id})" aria-label="Edit ${escapeHtml(a.fullName)}" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-primary hover:bg-light-surface-container transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+            </button>
+            <button type="button" onclick="askDelete(${a.id})" aria-label="Delete ${escapeHtml(a.fullName)}" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-error hover:bg-light-error-container transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function openApplicantModal(id) {
+      const modal = document.getElementById('applicant-modal');
+      const form = document.getElementById('applicant-form');
+      form.reset();
+      if (id) {
+        const a = applicants.find(x => x.id === id);
+        if (!a) return;
+        document.getElementById('modal-title').textContent = 'Edit Applicant Record';
+        document.getElementById('field-id').value = a.id;
+        document.getElementById('field-fullname').value = a.fullName;
+        document.getElementById('field-nickname').value = a.nickname;
+        document.getElementById('field-position').value = a.position;
+        document.getElementById('field-status').value = a.status;
+        document.getElementById('field-phone').value = a.phone;
+        document.getElementById('field-email').value = a.email;
+        document.getElementById('field-notes').value = a.notes;
+      } else {
+        document.getElementById('modal-title').textContent = 'Add Applicant';
+        document.getElementById('field-id').value = '';
+      }
+      modal.showModal();
+    }
+
+    function closeApplicantModal() {
+      document.getElementById('applicant-modal').close();
+    }
+
+    function saveApplicant(e) {
+      e.preventDefault();
+      const idVal = document.getElementById('field-id').value;
+      const today = new Date().toISOString().slice(0, 10);
+      const record = {
+        fullName: document.getElementById('field-fullname').value.trim(),
+        nickname: document.getElementById('field-nickname').value.trim(),
+        position: document.getElementById('field-position').value.trim(),
+        status: document.getElementById('field-status').value,
+        phone: document.getElementById('field-phone').value.trim(),
+        email: document.getElementById('field-email').value.trim(),
+        notes: document.getElementById('field-notes').value.trim(),
+        lastUpdated: today
+      };
+
+      if (idVal) {
+        const idx = applicants.findIndex(x => x.id === Number(idVal));
+        if (idx > -1) {
+          applicants[idx] = { ...applicants[idx], ...record };
+          showToast('Applicant record updated.');
+        }
+      } else {
+        const nextId = applicants.length ? Math.max(...applicants.map(x => x.id)) + 1 : 1;
+        applicants.unshift({ id: nextId, appliedDate: today, ...record });
+        showToast('New applicant added.');
+      }
+
+      persistData();
+      closeApplicantModal();
+      renderTable();
+    }
+
+    function askDelete(id) {
+      pendingDeleteId = id;
+      const a = applicants.find(x => x.id === id);
+      document.getElementById('delete-desc').textContent = a ? `Are you sure you want to permanently remove "${a.fullName}" from the recruitment tracker?` : 'Are you sure you want to remove this record?';
+      document.getElementById('delete-modal').showModal();
+    }
+
+    function confirmDelete() {
+      if (pendingDeleteId !== null) {
+        applicants = applicants.filter(x => x.id !== pendingDeleteId);
+        persistData();
+        renderTable();
+        showToast('Applicant record deleted.');
+        pendingDeleteId = null;
+      }
+      document.getElementById('delete-modal').close();
+    }
+
+    const I18N = {
+      en: {
+        nav_dashboard: 'Dashboard',
+        nav_handbook: 'Company Handbook',
+        nav_recruitment: 'Recruitment Status',
+        nav_documents: 'Document Checklist & Workflow',
+        nav_handover: 'To-Do Lists & Handover',
+        user_role: 'HR Trainee · Authorized'
+      },
+      th: {
+        nav_dashboard: 'แดชบอร์ด',
+        nav_handbook: 'คู่มือบริษัทและระเบียบ',
+        nav_recruitment: 'สถานะผู้สมัครงาน',
+        nav_documents: 'เช็กลิสต์เอกสาร & Workflow',
+        nav_handover: 'รายการงานค้าง & ส่งมอบงาน',
+        user_role: 'นักศึกษาฝึกงาน HR · ได้รับอนุญาต'
+      }
+    };
+
+    const STATUS_TH = {
+      'Application Received': 'ได้รับใบสมัครแล้ว',
+      'Under Review': 'กำลังพิจารณา',
+      'Shortlisted': 'ผ่านคัดเลือกรอบแรก',
+      'Interview Scheduled': 'นัดสัมภาษณ์แล้ว 🔵',
+      'Awaiting Job Confirmation': 'รอการยืนยันเข้างาน 🟡',
+      'Confirmed Employment': 'ยืนยันการจ้างงานแล้ว 🟢',
+      'Not Selected': 'ไม่ผ่านการคัดเลือก',
+      'Withdrawn': 'สละสิทธิ์'
+    };
+
+    let currentLang = 'th';
+    try { currentLang = localStorage.getItem('kantana_hr_lang') || 'th'; } catch (e) {}
+
+    function setLang(lang) {
+      currentLang = lang;
+      try { localStorage.setItem('kantana_hr_lang', lang); } catch (e) {}
+      document.documentElement.lang = lang;
+      const dict = I18N[lang] || I18N.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const btnEn = document.getElementById('lang-btn-en');
+      const btnTh = document.getElementById('lang-btn-th');
+      if (btnEn && btnTh) {
+        btnEn.className = lang === 'en' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+        btnTh.className = lang === 'th' ? 'py-1.5 rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors' : 'py-1.5 rounded font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors';
+      }
+      const h1 = document.querySelector('main h1');
+      if (h1) h1.textContent = lang === 'th' ? 'สถานะผู้สมัครงาน (Status of Application)' : 'Recruitment Application Status';
+      const addBtn = document.querySelector('main header button span[data-design-text-token="label-lg"]');
+      if (addBtn) addBtn.textContent = lang === 'th' ? 'เพิ่มผู้สมัครใหม่' : 'Add Applicant';
+      const ths = document.querySelectorAll('table thead th span');
+      const thLabels = lang === 'th'
+        ? ['ลำดับ', 'ชื่อ-นามสกุลผู้สมัคร', 'ชื่อเล่น', 'ตำแหน่งที่สมัคร', 'สถานะการสมัคร', 'เบอร์โทรศัพท์', 'อีเมล', 'หมายเหตุเพิ่มเติม', 'อัปเดตล่าสุด', 'จัดการ']
+        : ['No.', "Applicant's Full Name", 'Nickname', 'Position Applied For', 'Application Status', 'Phone Number', 'Email Address', 'Additional Notes', 'Last Updated', 'Actions'];
+      ths.forEach((sp, i) => { if (thLabels[i]) sp.textContent = thLabels[i]; });
+      renderTable();
+    }
+
+    function toggleMobileSidebar() {
+      const sidebar = document.getElementById('app-sidebar');
+      sidebar.classList.toggle('hidden');
+      sidebar.classList.toggle('flex');
+      sidebar.classList.toggle('fixed');
+      sidebar.classList.toggle('inset-y-0');
+      sidebar.classList.toggle('left-0');
+      sidebar.classList.toggle('w-[260px]');
+      sidebar.classList.toggle('shadow-xl');
+    }
+
+    loadData();
+    setLang(currentLang);
+  </script>
+
+
+</body></html>
